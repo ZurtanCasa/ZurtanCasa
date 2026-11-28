@@ -1,21 +1,21 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-11-28T01:33:09.410775-03:00",
+  "_ultima_actualizacion": "2026-11-28T15:46:23.617819-03:00",
   "periodos": {
     "today": {
-      "spend": 0.66,
+      "spend": 3.92,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 446,
-      "clicks": 11
+      "impressions": 2456,
+      "clicks": 47
     },
     "yesterday": {
       "spend": 7.33,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 2555,
+      "impressions": 2560,
       "clicks": 46
     },
     "last_7d": {
@@ -23,7 +23,7 @@
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 4148,
+      "impressions": 4153,
       "clicks": 113
     },
     "last_30d": {
@@ -31,7 +31,7 @@
       "revenue_reportado": 1320.0,
       "roas": 5.24,
       "conversiones": 1,
-      "impressions": 258547,
+      "impressions": 258552,
       "clicks": 10061
     }
   },
@@ -66,7 +66,7 @@
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 4148,
+      "impressions": 4153,
       "clicks": 113
     },
     {
@@ -196,32 +196,32 @@
     {
       "year": 2026,
       "month": 11,
-      "spend": 225.97,
+      "spend": 229.23,
       "revenue_reportado": 1320.0,
-      "roas": 5.84,
+      "roas": 5.76,
       "conversiones": 1,
-      "impressions": 243229,
-      "clicks": 8814
+      "impressions": 245244,
+      "clicks": 8850
     }
   ],
   "marketing": {
     "periodos": {
       "today": {
-        "impressions": 446,
-        "reach": 336,
-        "spend": 0.66,
-        "cpm": 1.48,
-        "clicks": 11,
+        "impressions": 2456,
+        "reach": 1516,
+        "spend": 3.92,
+        "cpm": 1.6,
+        "clicks": 47,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
         "new_followers_fb": 1,
         "new_followers_ig": 0
       },
       "yesterday": {
-        "impressions": 2555,
-        "reach": 1349,
+        "impressions": 2560,
+        "reach": 1353,
         "spend": 7.33,
-        "cpm": 2.87,
+        "cpm": 2.86,
         "clicks": 46,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
@@ -229,26 +229,26 @@
         "new_followers_ig": 0
       },
       "last_7d": {
-        "impressions": 4148,
-        "reach": 1936,
+        "impressions": 4153,
+        "reach": 1941,
         "spend": 14.97,
-        "cpm": 3.61,
+        "cpm": 3.6,
         "clicks": 113,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 938,
+        "profile_visits_ig": 949,
         "new_followers_fb": 6,
-        "new_followers_ig": 149
+        "new_followers_ig": 189
       },
       "last_30d": {
-        "impressions": 258547,
+        "impressions": 258552,
         "reach": 91356,
         "spend": 252.09,
         "cpm": 0.98,
         "clicks": 10061,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 11750,
+        "profile_visits_ig": 11761,
         "new_followers_fb": 42,
-        "new_followers_ig": 1024
+        "new_followers_ig": 1064
       }
     },
     "por_anuncio": [
@@ -257,28 +257,28 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "today": {
-            "impressions": 446,
-            "reach": 357,
-            "spend": 0.66,
-            "cpm": 1.48
+            "impressions": 2456,
+            "reach": 1516,
+            "spend": 3.92,
+            "cpm": 1.6
           },
           "yesterday": {
-            "impressions": 2555,
-            "reach": 1349,
+            "impressions": 2560,
+            "reach": 1353,
             "spend": 7.33,
-            "cpm": 2.87
+            "cpm": 2.86
           },
           "last_7d": {
-            "impressions": 4148,
-            "reach": 1936,
+            "impressions": 4153,
+            "reach": 1941,
             "spend": 14.97,
-            "cpm": 3.61
+            "cpm": 3.6
           },
           "last_30d": {
-            "impressions": 4148,
-            "reach": 1936,
+            "impressions": 4153,
+            "reach": 1941,
             "spend": 14.97,
-            "cpm": 3.61
+            "cpm": 3.6
           }
         }
       },
@@ -333,6 +333,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45041
+    "ig_followers_total": 45053
   }
 }
