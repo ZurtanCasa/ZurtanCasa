@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-01T17:30:25.326Z",
+  "_ultima_actualizacion": "2026-12-01T18:34:46.073Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1657,6 +1657,22 @@
       "estado": "Saldo a Favor",
       "created_at": "2026-11-27T15:25:22.503Z",
       "updated_at": "2026-11-27T15:25:22.503Z"
+    },
+    {
+      "id": "d0d01908-3891-4552-996b-afc1755d6af0",
+      "nombre": "Young Ramirez",
+      "celular": "",
+      "ci": "",
+      "direccion": "marco bruto 1332 apto 201",
+      "articulos": "2 pura lana clay 160x80",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "2026-12-02",
+      "horario": "Hasta las 16:00",
+      "notas": "",
+      "estado": "Pago y Sin Entregar",
+      "created_at": "2026-12-01T18:34:46.073Z",
+      "updated_at": "2026-12-01T18:34:46.073Z"
     }
   ]
 }
