@@ -1,37 +1,37 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-02T05:32:00.849827-03:00",
+  "_ultima_actualizacion": "2026-12-02T10:39:49.164694-03:00",
   "periodos": {
     "today": {
-      "spend": 0.39,
+      "spend": 1.55,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 315,
-      "clicks": 8
+      "impressions": 683,
+      "clicks": 18
     },
     "yesterday": {
-      "spend": 7.79,
+      "spend": 7.82,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 3746,
+      "impressions": 3749,
       "clicks": 105
     },
     "last_7d": {
-      "spend": 43.47,
+      "spend": 43.5,
       "revenue_reportado": 127.2,
-      "roas": 2.93,
+      "roas": 2.92,
       "conversiones": 1,
-      "impressions": 21230,
+      "impressions": 21233,
       "clicks": 463
     },
     "last_30d": {
-      "spend": 220.35,
+      "spend": 220.38,
       "revenue_reportado": 1447.2,
       "roas": 6.57,
       "conversiones": 2,
-      "impressions": 240600,
+      "impressions": 240603,
       "clicks": 8627
     }
   },
@@ -51,11 +51,11 @@
       "id": "120247886882040436",
       "nombre": "Coleccion Olivos",
       "tipo": "performance",
-      "spend": 43.47,
+      "spend": 43.5,
       "revenue_reportado": 127.2,
-      "roas": 2.93,
+      "roas": 2.92,
       "conversiones": 1,
-      "impressions": 21230,
+      "impressions": 21233,
       "clicks": 463
     },
     {
@@ -195,32 +195,32 @@
     {
       "year": 2026,
       "month": 12,
-      "spend": 8.18,
+      "spend": 9.37,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 4061,
-      "clicks": 113
+      "impressions": 4432,
+      "clicks": 123
     }
   ],
   "marketing": {
     "periodos": {
       "today": {
-        "impressions": 315,
-        "reach": 259,
-        "spend": 0.39,
-        "cpm": 1.24,
-        "clicks": 8,
+        "impressions": 683,
+        "reach": 525,
+        "spend": 1.55,
+        "cpm": 2.27,
+        "clicks": 18,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
         "new_followers_fb": 2,
         "new_followers_ig": 0
       },
       "yesterday": {
-        "impressions": 3746,
-        "reach": 2271,
-        "spend": 7.79,
-        "cpm": 2.08,
+        "impressions": 3749,
+        "reach": 2274,
+        "spend": 7.82,
+        "cpm": 2.09,
         "clicks": 105,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
@@ -228,9 +228,9 @@
         "new_followers_ig": 0
       },
       "last_7d": {
-        "impressions": 21230,
+        "impressions": 21233,
         "reach": 6684,
-        "spend": 43.47,
+        "spend": 43.5,
         "cpm": 2.05,
         "clicks": 463,
         "profile_visits_fb": 0,
@@ -239,9 +239,9 @@
         "new_followers_ig": 131
       },
       "last_30d": {
-        "impressions": 240600,
+        "impressions": 240603,
         "reach": 73282,
-        "spend": 220.35,
+        "spend": 220.38,
         "cpm": 0.92,
         "clicks": 8627,
         "profile_visits_fb": 0,
@@ -256,27 +256,27 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "today": {
-            "impressions": 315,
-            "reach": 259,
-            "spend": 0.39,
-            "cpm": 1.24
+            "impressions": 683,
+            "reach": 525,
+            "spend": 1.55,
+            "cpm": 2.27
           },
           "yesterday": {
-            "impressions": 3746,
-            "reach": 2271,
-            "spend": 7.79,
-            "cpm": 2.08
+            "impressions": 3749,
+            "reach": 2274,
+            "spend": 7.82,
+            "cpm": 2.09
           },
           "last_7d": {
-            "impressions": 21230,
+            "impressions": 21233,
             "reach": 6684,
-            "spend": 43.47,
+            "spend": 43.5,
             "cpm": 2.05
           },
           "last_30d": {
-            "impressions": 21230,
+            "impressions": 21233,
             "reach": 6684,
-            "spend": 43.47,
+            "spend": 43.5,
             "cpm": 2.05
           }
         }
