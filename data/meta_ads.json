@@ -1,14 +1,14 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-02T10:39:49.164694-03:00",
+  "_ultima_actualizacion": "2026-12-02T15:06:17.938388-03:00",
   "periodos": {
     "today": {
-      "spend": 1.55,
+      "spend": 2.67,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 683,
-      "clicks": 18
+      "impressions": 1569,
+      "clicks": 43
     },
     "yesterday": {
       "spend": 7.82,
@@ -195,22 +195,22 @@
     {
       "year": 2026,
       "month": 12,
-      "spend": 9.37,
+      "spend": 10.49,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 4432,
-      "clicks": 123
+      "impressions": 5318,
+      "clicks": 148
     }
   ],
   "marketing": {
     "periodos": {
       "today": {
-        "impressions": 683,
-        "reach": 525,
-        "spend": 1.55,
-        "cpm": 2.27,
-        "clicks": 18,
+        "impressions": 1569,
+        "reach": 1049,
+        "spend": 2.67,
+        "cpm": 1.7,
+        "clicks": 43,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
         "new_followers_fb": 2,
@@ -236,7 +236,7 @@
         "profile_visits_fb": 0,
         "profile_visits_ig": 929,
         "new_followers_fb": 7,
-        "new_followers_ig": 131
+        "new_followers_ig": 144
       },
       "last_30d": {
         "impressions": 240603,
@@ -247,7 +247,7 @@
         "profile_visits_fb": 0,
         "profile_visits_ig": 10293,
         "new_followers_fb": 27,
-        "new_followers_ig": 861
+        "new_followers_ig": 874
       }
     },
     "por_anuncio": [
@@ -256,10 +256,10 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "today": {
-            "impressions": 683,
-            "reach": 525,
-            "spend": 1.55,
-            "cpm": 2.27
+            "impressions": 1569,
+            "reach": 1049,
+            "spend": 2.67,
+            "cpm": 1.7
           },
           "yesterday": {
             "impressions": 3749,
@@ -320,6 +320,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45075
+    "ig_followers_total": 45078
   }
 }
