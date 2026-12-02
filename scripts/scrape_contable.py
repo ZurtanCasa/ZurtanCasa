@@ -198,44 +198,71 @@ def submit_month(frame, page, from_str: str, to_str: str, tmp_dir: str) -> str |
             print(f"      ⚠ No se pudo cargar formulario: {e}")
             return None
 
-    # Configurar fechas + IVA + XLS
-    # Usamos triple-click para limpiar el campo antes de escribir (GeneXus a veces
-    # ignora el seteo directo si el campo tiene un valor previo cacheado).
-    frame.evaluate(f"""() => {{
-        function clearAndSet(name, val) {{
-            const el = document.querySelector('[name="' + name + '"]');
-            if (!el) return false;
-            // Limpiar primero
-            el.value = '';
-            el.dispatchEvent(new Event('input',  {{bubbles: true}}));
-            // Ahora setear el nuevo valor
-            el.value = val;
-            el.dispatchEvent(new Event('input',  {{bubbles: true}}));
-            el.dispatchEvent(new Event('change', {{bubbles: true}}));
-            el.dispatchEvent(new Event('blur',   {{bubbles: true}}));
-            return true;
-        }}
-        function clickChk(name) {{
-            const el = document.querySelector('[name="' + name + '"]');
-            if (el && el.type === 'checkbox' && !el.checked)
-                el.dispatchEvent(new MouseEvent('click', {{bubbles: true, cancelable: true, view: window}}));
-        }}
-        clearAndSet('vDOCFECHA1',    '{from_str}');
-        clearAndSet('vDOCFECHA1_TO', '{to_str}');
-        clickChk('vIVAINCLUIDO');
-        clickChk('vGENERARXLS');
-    }}""")
-    time.sleep(3)
+    # Configurar fechas + IVA + XLS, VERIFICANDO que las fechas queden seteadas.
+    # La primera interacción con el form GeneXus a veces llega "fría" (sin
+    # terminar de renderizar) y el seteo se ignora → fechas en None y el reporte
+    # sale vacío. Esto pasa sobre todo con el mes en curso cuando el resto de los
+    # meses viene de cache (es la única bajada fresca). Reintentamos recargando el
+    # formulario hasta que las fechas realmente queden escritas.
+    def _set_form_and_read():
+        frame.evaluate(f"""() => {{
+            function clearAndSet(name, val) {{
+                const el = document.querySelector('[name="' + name + '"]');
+                if (!el) return false;
+                el.value = '';
+                el.dispatchEvent(new Event('input',  {{bubbles: true}}));
+                el.value = val;
+                el.dispatchEvent(new Event('input',  {{bubbles: true}}));
+                el.dispatchEvent(new Event('change', {{bubbles: true}}));
+                el.dispatchEvent(new Event('blur',   {{bubbles: true}}));
+                return true;
+            }}
+            function clickChk(name) {{
+                const el = document.querySelector('[name="' + name + '"]');
+                if (el && el.type === 'checkbox' && !el.checked)
+                    el.dispatchEvent(new MouseEvent('click', {{bubbles: true, cancelable: true, view: window}}));
+            }}
+            clearAndSet('vDOCFECHA1',    '{from_str}');
+            clearAndSet('vDOCFECHA1_TO', '{to_str}');
+            clickChk('vIVAINCLUIDO');
+            clickChk('vGENERARXLS');
+        }}""")
+        time.sleep(3)
+        return frame.evaluate("""() => ({
+            btnEnter:  !!document.querySelector('[name="BTNENTER"]'),
+            btnExport: !!document.querySelector('input#BTNEXPORT, [name="BTNEXPORT"]'),
+            fechaFrom: (document.querySelector('[name="vDOCFECHA1"]')    || {}).value || null,
+            fechaTo:   (document.querySelector('[name="vDOCFECHA1_TO"]') || {}).value || null,
+        })""")
 
-    # Verificar que las fechas quedaron seteadas correctamente
-    btns = frame.evaluate("""() => ({
-        btnEnter:  !!document.querySelector('[name="BTNENTER"]'),
-        btnExport: !!document.querySelector('input#BTNEXPORT, [name="BTNEXPORT"]'),
-        fechaFrom: (document.querySelector('[name="vDOCFECHA1"]')    || {}).value || null,
-        fechaTo:   (document.querySelector('[name="vDOCFECHA1_TO"]') || {}).value || null,
-    })""")
+    btns = _set_form_and_read()
+    for intento in range(1, 4):
+        if btns.get("fechaFrom") and btns.get("fechaTo"):
+            break
+        print(f"      ⚠ Fechas no quedaron seteadas (intento {intento}): "
+              f"from={btns.get('fechaFrom')!r} to={btns.get('fechaTo')!r} — recargo formulario")
+        try:
+            frame.goto(VENTAS_URL, wait_until="domcontentloaded", timeout=30000)
+            try:
+                frame.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:
+                pass
+            frame.wait_for_selector(FORM_SEL, timeout=20000)
+        except Exception:
+            try:
+                go_to_ventas(frame, page)
+                frame.wait_for_selector(FORM_SEL, timeout=20000)
+            except Exception:
+                pass
+        time.sleep(2)
+        btns = _set_form_and_read()
+
     print(f"      form: btnEnter={btns.get('btnEnter')} btnExport={btns.get('btnExport')} "
           f"fechaFrom={btns.get('fechaFrom')!r} fechaTo={btns.get('fechaTo')!r}")
+
+    if not (btns.get("fechaFrom") and btns.get("fechaTo")):
+        print("      ⚠ No se pudieron setear las fechas tras reintentos — se aborta el mes")
+        return None
 
     # ── Flujo 1: BTNENTER → procesosww (patrón habitual Zeta) ──────────────
     if btns.get("btnEnter"):
