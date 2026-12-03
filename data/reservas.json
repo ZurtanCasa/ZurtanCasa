@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-03T15:17:04.732Z",
+  "_ultima_actualizacion": "2026-12-03T15:17:26.265Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -351,11 +351,12 @@
       "articulos": "YUTE Y LANA 300 X 200 GREEN",
       "sena": "",
       "sena_devuelta": false,
-      "fecha_entrega": "",
+      "fecha_entrega": "2026-12-03",
       "notas": "",
       "estado": "Pago y Sin Entregar",
       "created_at": "2026-09-28T17:28:47.170552-03:00",
-      "updated_at": "2026-12-03T14:50:01.534Z"
+      "updated_at": "2026-12-03T15:17:26.265Z",
+      "horario": ""
     },
     {
       "id": "c883426b-8af1-418a-986b-e9d7fd131923",
