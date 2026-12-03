@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-03T14:49:24.985Z",
+  "_ultima_actualizacion": "2026-12-03T14:49:40.959Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -471,11 +471,12 @@
       "articulos": "2 YUTE Y LANA GREEN 3X2\ndecoradora MARIANA JAUME 099285321\nLA MESA LA ESTA RETIRANDO 3 DE NOV",
       "sena": "420 SE LE DEBE",
       "sena_devuelta": false,
-      "fecha_entrega": "",
+      "fecha_entrega": "2026-12-03",
       "notas": "SE LE DEBE LA SENA",
       "estado": "Pago y Sin Entregar",
       "created_at": "2026-10-01T21:58:43.696Z",
-      "updated_at": "2026-11-05T21:46:12.869Z"
+      "updated_at": "2026-12-03T14:49:40.959Z",
+      "horario": ""
     },
     {
       "id": "ce082997-a275-4414-973f-8d0b3432ce2a",
