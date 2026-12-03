@@ -1,14 +1,14 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-03T14:56:44.072727-03:00",
+  "_ultima_actualizacion": "2026-12-03T19:06:19.117103-03:00",
   "periodos": {
     "today": {
-      "spend": 1.91,
+      "spend": 3.0,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 591,
-      "clicks": 22
+      "impressions": 1029,
+      "clicks": 32
     },
     "yesterday": {
       "spend": 5.3,
@@ -195,22 +195,22 @@
     {
       "year": 2026,
       "month": 12,
-      "spend": 15.03,
+      "spend": 16.12,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 7449,
-      "clicks": 209
+      "impressions": 7887,
+      "clicks": 219
     }
   ],
   "marketing": {
     "periodos": {
       "today": {
-        "impressions": 591,
-        "reach": 434,
-        "spend": 1.91,
-        "cpm": 3.23,
-        "clicks": 22,
+        "impressions": 1029,
+        "reach": 675,
+        "spend": 3.0,
+        "cpm": 2.92,
+        "clicks": 32,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
         "new_followers_fb": 0,
@@ -256,10 +256,10 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "today": {
-            "impressions": 591,
-            "reach": 439,
-            "spend": 1.91,
-            "cpm": 3.23
+            "impressions": 1029,
+            "reach": 679,
+            "spend": 3.0,
+            "cpm": 2.92
           },
           "yesterday": {
             "impressions": 3109,
@@ -320,6 +320,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45087
+    "ig_followers_total": 45085
   }
 }
