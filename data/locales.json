@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-04T19:56:47.728363-03:00",
+  "_ultima_actualizacion": "2026-12-05T00:54:35.104130-03:00",
   "locales": [
     {
       "id": "juan_b_alberdi",
@@ -484,7 +484,7 @@
           "devoluciones": 0,
           "orders_count": 0,
           "moneda_mix_original": {},
-          "tasa_uyu_usd": 40.862859,
+          "tasa_uyu_usd": 40.833459,
           "_emitida_filtered": true
         }
       ]
