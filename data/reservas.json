@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-09T15:37:08.326Z",
+  "_ultima_actualizacion": "2026-12-09T15:54:51.146Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1732,7 +1732,7 @@
       "celular": "095283914",
       "ci": "42928072",
       "direccion": "Zorrilla de San martin esq Filadelfia. Complejo Aires de Lagomar. Apto H002",
-      "articulos": "Alfombras 1178 y 58717",
+      "articulos": "Alfombras 1178",
       "sena": "",
       "sena_devuelta": false,
       "fecha_entrega": "2026-12-07",
@@ -1740,7 +1740,7 @@
       "notas": "Tienen a favor USD410",
       "estado": "Reservas",
       "created_at": "2026-12-05T14:32:30.407Z",
-      "updated_at": "2026-12-07T21:07:49.899Z"
+      "updated_at": "2026-12-09T15:54:51.146Z"
     },
     {
       "id": "fa21c5d5-05f3-451d-aa8a-e76742606ec9",
