@@ -1,62 +1,62 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-08T22:48:21.960722-03:00",
+  "_ultima_actualizacion": "2026-12-09T04:27:43.161832-03:00",
   "periodos": {
     "today": {
-      "spend": 5.74,
+      "spend": 0.28,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 1879,
-      "clicks": 60
+      "impressions": 154,
+      "clicks": 1
     },
     "yesterday": {
-      "spend": 4.78,
+      "spend": 6.23,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 1991,
-      "clicks": 60
+      "impressions": 2034,
+      "clicks": 68
     },
     "last_7d": {
-      "spend": 41.69,
+      "spend": 40.1,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 15485,
-      "clicks": 481
+      "impressions": 13770,
+      "clicks": 444
     },
     "last_30d": {
-      "spend": 162.7,
+      "spend": 161.4,
       "revenue_reportado": 1447.2,
-      "roas": 8.89,
+      "roas": 8.97,
       "conversiones": 2,
-      "impressions": 175724,
-      "clicks": 6002
+      "impressions": 165317,
+      "clicks": 5629
     }
   },
   "campanas": [
     {
-      "id": "120248395191950436",
-      "nombre": "Promocion Noviembre Catalogo",
-      "tipo": "performance",
-      "spend": 85.33,
-      "revenue_reportado": 1320.0,
-      "roas": 15.47,
-      "conversiones": 1,
-      "impressions": 142755,
-      "clicks": 5163
-    },
-    {
       "id": "120247886882040436",
       "nombre": "Coleccion Olivos",
       "tipo": "performance",
-      "spend": 77.37,
+      "spend": 83.6,
       "revenue_reportado": 127.2,
-      "roas": 1.64,
+      "roas": 1.52,
       "conversiones": 1,
-      "impressions": 32969,
-      "clicks": 839
+      "impressions": 35003,
+      "clicks": 907
+    },
+    {
+      "id": "120248395191950436",
+      "nombre": "Promocion Noviembre Catalogo",
+      "tipo": "performance",
+      "spend": 77.8,
+      "revenue_reportado": 1320.0,
+      "roas": 16.97,
+      "conversiones": 1,
+      "impressions": 130314,
+      "clicks": 4722
     }
   ],
   "historico_mensual": [
@@ -173,59 +173,59 @@
     {
       "year": 2026,
       "month": 12,
-      "spend": 47.43,
+      "spend": 48.2,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 17364,
-      "clicks": 541
+      "impressions": 17673,
+      "clicks": 550
     }
   ],
   "marketing": {
     "periodos": {
       "today": {
-        "impressions": 1879,
-        "reach": 1074,
-        "spend": 5.74,
-        "cpm": 3.05,
-        "clicks": 60,
+        "impressions": 154,
+        "reach": 127,
+        "spend": 0.28,
+        "cpm": 1.82,
+        "clicks": 1,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
         "new_followers_fb": 0,
         "new_followers_ig": 0
       },
       "yesterday": {
-        "impressions": 1991,
-        "reach": 1026,
-        "spend": 4.78,
-        "cpm": 2.4,
-        "clicks": 60,
+        "impressions": 2034,
+        "reach": 1155,
+        "spend": 6.23,
+        "cpm": 3.06,
+        "clicks": 68,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
-        "new_followers_fb": 1,
+        "new_followers_fb": 0,
         "new_followers_ig": 0
       },
       "last_7d": {
-        "impressions": 15485,
-        "reach": 6111,
-        "spend": 41.69,
-        "cpm": 2.69,
-        "clicks": 481,
+        "impressions": 13770,
+        "reach": 5115,
+        "spend": 40.1,
+        "cpm": 2.91,
+        "clicks": 444,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 1744,
+        "profile_visits_ig": 1982,
         "new_followers_fb": 1,
-        "new_followers_ig": 160
+        "new_followers_ig": 146
       },
       "last_30d": {
-        "impressions": 175724,
-        "reach": 38394,
-        "spend": 162.7,
-        "cpm": 0.93,
-        "clicks": 6002,
+        "impressions": 165317,
+        "reach": 37524,
+        "spend": 161.4,
+        "cpm": 0.98,
+        "clicks": 5629,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 9759,
-        "new_followers_fb": 20,
-        "new_followers_ig": 872
+        "profile_visits_ig": 9462,
+        "new_followers_fb": 19,
+        "new_followers_ig": 790
       }
     },
     "por_anuncio": [
@@ -234,28 +234,28 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "today": {
-            "impressions": 1879,
-            "reach": 1074,
-            "spend": 5.74,
-            "cpm": 3.05
+            "impressions": 154,
+            "reach": 127,
+            "spend": 0.28,
+            "cpm": 1.82
           },
           "yesterday": {
-            "impressions": 1991,
-            "reach": 1026,
-            "spend": 4.78,
-            "cpm": 2.4
+            "impressions": 2034,
+            "reach": 1155,
+            "spend": 6.23,
+            "cpm": 3.06
           },
           "last_7d": {
-            "impressions": 15485,
-            "reach": 6111,
-            "spend": 41.69,
-            "cpm": 2.69
+            "impressions": 13770,
+            "reach": 5115,
+            "spend": 40.1,
+            "cpm": 2.91
           },
           "last_30d": {
-            "impressions": 32969,
-            "reach": 9828,
-            "spend": 77.37,
-            "cpm": 2.35
+            "impressions": 35003,
+            "reach": 10283,
+            "spend": 83.6,
+            "cpm": 2.39
           }
         }
       },
@@ -264,9 +264,9 @@
         "nombre": "Promo nov catalogo",
         "periodos": {
           "last_30d": {
-            "impressions": 142755,
-            "reach": 28833,
-            "spend": 85.33,
+            "impressions": 130314,
+            "reach": 27444,
+            "spend": 77.8,
             "cpm": 0.6
           }
         }
@@ -274,6 +274,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45197
+    "ig_followers_total": 45203
   }
 }
