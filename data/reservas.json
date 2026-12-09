@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-09T21:55:32.795Z",
+  "_ultima_actualizacion": "2026-12-09T23:20:36.887Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1748,7 +1748,7 @@
       "celular": "",
       "ci": "",
       "direccion": "",
-      "articulos": "3 tablas irregulares de 45 cm\n2 servidores de ensalada parisino 25cm",
+      "articulos": "3 tablas irregulares de 45 cm\n2 servidores de ensalada parisino 25cm\n1 copetinero de 3 compartimentos",
       "sena": "",
       "sena_devuelta": false,
       "fecha_entrega": "",
@@ -1756,7 +1756,7 @@
       "notas": "",
       "estado": "Reservas",
       "created_at": "2026-12-07T14:46:29.854Z",
-      "updated_at": "2026-12-07T14:46:29.854Z"
+      "updated_at": "2026-12-09T23:20:36.887Z"
     },
     {
       "id": "e202ff12-45ac-4183-b9f1-4f05cf5adf89",
