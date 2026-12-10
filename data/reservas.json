@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-10T20:12:25.550Z",
+  "_ultima_actualizacion": "2026-12-10T20:37:47.846Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1854,6 +1854,22 @@
       "estado": "Pago y Sin Entregar",
       "created_at": "2026-12-10T19:36:36.087Z",
       "updated_at": "2026-12-10T19:36:36.087Z"
+    },
+    {
+      "id": "611353cf-ea18-4d4e-8f33-1e561f64e502",
+      "nombre": "MARISA GARD",
+      "celular": "",
+      "ci": "",
+      "direccion": "EDIFICIO GREENFIELD",
+      "articulos": "YUTE Y LANA BEIGE 350X250 SIN FLECOS",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "",
+      "horario": "",
+      "notas": "",
+      "estado": "Pago y Sin Entregar",
+      "created_at": "2026-12-10T20:37:47.846Z",
+      "updated_at": "2026-12-10T20:37:47.846Z"
     }
   ]
 }
