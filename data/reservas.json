@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-10T17:44:55.634Z",
+  "_ultima_actualizacion": "2026-12-10T17:45:10.731Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1707,9 +1707,9 @@
       "fecha_entrega": "",
       "horario": "",
       "notas": "Paga el total el 10. Llamar. Ya tiene la alfombra.",
-      "estado": "Reservas",
+      "estado": "Pago y Entregado",
       "created_at": "2026-12-03T15:21:59.995Z",
-      "updated_at": "2026-12-10T17:44:55.634Z"
+      "updated_at": "2026-12-10T17:45:10.731Z"
     },
     {
       "id": "2e196f8b-2f5f-4b25-8ca2-3e79ef3188d4",
