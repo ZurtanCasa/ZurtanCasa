@@ -20,6 +20,7 @@ const ESTADOS = [
   "S/F",
   "Alfombras a Medida",
   "Préstamos",
+  "Alquileres",
   "Pago y Entregado",
 ];
 

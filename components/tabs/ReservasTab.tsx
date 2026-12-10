@@ -15,6 +15,7 @@ const ESTADOS_ACTIVOS = [
   { key: "S/F",                         color: "#d946ef" },
   { key: "Alfombras a Medida",          color: "#a855f7" },
   { key: "Préstamos",                   color: "#14b8a6" },
+  { key: "Alquileres",                  color: "#84cc16" },
 ];
 const ESTADO_ARCHIVADO = "Pago y Entregado";
 const TODOS = [...ESTADOS_ACTIVOS.map((e) => e.key), ESTADO_ARCHIVADO];
