@@ -1,15 +1,15 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-09T04:27:42.300970-03:00",
+  "_ultima_actualizacion": "2026-12-09T22:24:26.866552-03:00",
   "configuracion": {
     "tax_included": true,
     "moneda": "USD"
   },
   "mes_actual": {
-    "orders_count": 0,
-    "revenue_bruto": 0,
-    "revenue_neto_sin_iva": 0.0,
-    "aov": 0,
+    "orders_count": 1,
+    "revenue_bruto": 331.6,
+    "revenue_neto_sin_iva": 271.8,
+    "aov": 331.6,
     "refunds": 0
   },
   "historico_mensual": [
@@ -26,6 +26,13 @@
       "revenue_bruto": 1555.7,
       "orders_count": 4,
       "total_tax": 279.96000000000004
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "revenue_bruto": 331.6,
+      "orders_count": 1,
+      "total_tax": 62.0
     }
   ]
 }
