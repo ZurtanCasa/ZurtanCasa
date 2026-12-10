@@ -1,21 +1,21 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-10T03:15:02.142050-03:00",
+  "_ultima_actualizacion": "2026-12-10T08:07:01.080662-03:00",
   "periodos": {
     "today": {
-      "spend": 0.16,
+      "spend": 0.43,
       "revenue_reportado": 0.0,
       "roas": 0.0,
       "conversiones": 0,
-      "impressions": 58,
-      "clicks": 1
+      "impressions": 104,
+      "clicks": 4
     },
     "yesterday": {
       "spend": 5.31,
       "revenue_reportado": 331.6,
       "roas": 62.45,
       "conversiones": 1,
-      "impressions": 1268,
+      "impressions": 1270,
       "clicks": 34
     },
     "last_7d": {
@@ -23,7 +23,7 @@
       "revenue_reportado": 331.6,
       "roas": 8.27,
       "conversiones": 1,
-      "impressions": 11930,
+      "impressions": 11932,
       "clicks": 396
     },
     "last_30d": {
@@ -31,7 +31,7 @@
       "revenue_reportado": 1778.8,
       "roas": 11.07,
       "conversiones": 3,
-      "impressions": 156075,
+      "impressions": 156077,
       "clicks": 5314
     }
   },
@@ -44,7 +44,7 @@
       "revenue_reportado": 458.8,
       "roas": 5.16,
       "conversiones": 2,
-      "impressions": 36272,
+      "impressions": 36274,
       "clicks": 941
     },
     {
@@ -173,32 +173,32 @@
     {
       "year": 2026,
       "month": 12,
-      "spend": 53.39,
+      "spend": 53.66,
       "revenue_reportado": 331.6,
-      "roas": 6.21,
+      "roas": 6.18,
       "conversiones": 1,
-      "impressions": 18846,
-      "clicks": 584
+      "impressions": 18894,
+      "clicks": 587
     }
   ],
   "marketing": {
     "periodos": {
       "today": {
-        "impressions": 58,
-        "reach": 56,
-        "spend": 0.16,
-        "cpm": 2.76,
-        "clicks": 1,
+        "impressions": 104,
+        "reach": 92,
+        "spend": 0.43,
+        "cpm": 4.13,
+        "clicks": 4,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
         "new_followers_fb": 0,
         "new_followers_ig": 0
       },
       "yesterday": {
-        "impressions": 1268,
+        "impressions": 1270,
         "reach": 770,
         "spend": 5.31,
-        "cpm": 4.19,
+        "cpm": 4.18,
         "clicks": 34,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
@@ -206,24 +206,24 @@
         "new_followers_ig": 0
       },
       "last_7d": {
-        "impressions": 11930,
+        "impressions": 11932,
         "reach": 4154,
         "spend": 40.11,
         "cpm": 3.36,
         "clicks": 396,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 2207,
+        "profile_visits_ig": 2212,
         "new_followers_fb": 1,
         "new_followers_ig": 156
       },
       "last_30d": {
-        "impressions": 156075,
+        "impressions": 156077,
         "reach": 36893,
         "spend": 160.71,
         "cpm": 1.03,
         "clicks": 5314,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 8966,
+        "profile_visits_ig": 8971,
         "new_followers_fb": 19,
         "new_followers_ig": 751
       }
@@ -234,25 +234,25 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "today": {
-            "impressions": 58,
-            "reach": 56,
-            "spend": 0.16,
-            "cpm": 2.76
+            "impressions": 104,
+            "reach": 92,
+            "spend": 0.43,
+            "cpm": 4.13
           },
           "yesterday": {
-            "impressions": 1268,
+            "impressions": 1270,
             "reach": 770,
             "spend": 5.31,
-            "cpm": 4.19
+            "cpm": 4.18
           },
           "last_7d": {
-            "impressions": 11930,
+            "impressions": 11932,
             "reach": 4154,
             "spend": 40.11,
             "cpm": 3.36
           },
           "last_30d": {
-            "impressions": 36272,
+            "impressions": 36274,
             "reach": 10571,
             "spend": 88.91,
             "cpm": 2.45
@@ -274,6 +274,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45236
+    "ig_followers_total": 45235
   }
 }
