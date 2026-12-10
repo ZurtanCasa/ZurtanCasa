@@ -108,37 +108,42 @@ def login(page, user, password):
     print(f"  Login OK — {frame.url}")
     return frame
 
-FORM_SEL = "[name='BTNENTER'], [name='vDOCFECHA1'], [name='BTNEXPORT']"
+# El campo de fecha real es la ÚNICA señal confiable de que estamos en el
+# formulario de Ventas y Devoluciones. BTNENTER/BTNEXPORT también existen en
+# otras páginas de Zeta (p.ej. el inicio), así que usarlos daba falsos positivos:
+# el scraper creía estar en el form, seteaba las fechas en la nada y bajaba un
+# reporte vacío (mes en 0).
+FORM_SEL = "[name='vDOCFECHA1']"
 
 def _form_ready(frame) -> bool:
     """Devuelve True si el formulario de ventas está cargado en el frame."""
-    return frame.evaluate("""() => !!(
-        document.querySelector('[name="BTNENTER"]') ||
-        document.querySelector('[name="vDOCFECHA1"]') ||
-        document.querySelector('[name="BTNEXPORT"]')
-    )""")
+    return frame.evaluate("""() => !!document.querySelector('[name="vDOCFECHA1"]')""")
 
 def go_to_ventas(frame, page):
     """Navega al formulario Ventas y Devoluciones.
     Intenta la URL directa primero; si no carga el form, usa el panel de favoritos.
     Después de la navegación, espera activamente a que el form aparezca."""
 
-    # Intento 1: URL directa
-    try:
-        frame.goto(VENTAS_URL, wait_until="domcontentloaded", timeout=30000)
+    # Intento 1: URL directa (reintentando — a veces el form GeneXus tarda en
+    # renderizar el campo de fechas, y un primer load viene incompleto).
+    for intento in range(1, 4):
         try:
-            frame.wait_for_load_state("networkidle", timeout=15000)
-        except Exception:
-            pass
-        try:
-            frame.wait_for_selector(FORM_SEL, timeout=15000)
-            print(f"  Ventas form cargado vía URL directa — {frame.url}")
-            return
-        except Exception:
-            pass
-        print("  URL directa cargó pero sin formulario, intentando favoritos...")
-    except Exception as e:
-        print(f"  URL directa falló ({e}), intentando favoritos...")
+            frame.goto(VENTAS_URL, wait_until="domcontentloaded", timeout=30000)
+            try:
+                frame.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:
+                pass
+            try:
+                frame.wait_for_selector(FORM_SEL, timeout=25000)
+                print(f"  Ventas form cargado vía URL directa (intento {intento}) — {frame.url}")
+                return
+            except Exception:
+                pass
+            print(f"  URL directa cargó pero sin formulario (intento {intento}) — {frame.url}")
+        except Exception as e:
+            print(f"  URL directa falló (intento {intento}: {e})")
+        time.sleep(3)
+    print("  URL directa no trajo el formulario, intentando favoritos...")
 
     # Intento 2: panel de favoritos — buscar por texto "Ventas"
     FAV_URL = "https://www.zetasoftware.com/z.gestion.comprobantes.comprobantesfavoritosusuario"
