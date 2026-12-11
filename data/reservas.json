@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-10T21:50:37.181Z",
+  "_ultima_actualizacion": "2026-12-11T16:52:44.462Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1918,6 +1918,22 @@
       "estado": "Pago y Entregado",
       "created_at": "2026-12-10T21:50:37.181Z",
       "updated_at": "2026-12-10T21:50:37.181Z"
+    },
+    {
+      "id": "aac4b73c-010b-40b7-835d-8579e4f4ce81",
+      "nombre": "CAMILA GINEVRA",
+      "celular": "",
+      "ci": "",
+      "direccion": "SOLANAS CHALLET KAIROS",
+      "articulos": "1   CODIGO 24758 250X350 POLI BROWN \n4   CODIGO 24503 PET BARK 3X2\n1    CODIGO 245414 PET BARK 4X3\n1    CODIGO 24758  POLI BROWN 3X4\n1    CODIGO 24758  POLI  BROWN 2X3",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "2026-12-15",
+      "horario": "LUNES CONFIRMAR HORARIO QUE LLEGA EL CAMION",
+      "notas": "",
+      "estado": "Pago y Sin Entregar",
+      "created_at": "2026-12-11T16:52:44.462Z",
+      "updated_at": "2026-12-11T16:52:44.462Z"
     }
   ]
 }
