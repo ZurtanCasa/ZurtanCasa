@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-14T19:21:59.282Z",
+  "_ultima_actualizacion": "2026-12-14T21:02:56.969Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1950,6 +1950,22 @@
       "estado": "Entregado y Sin Pagar",
       "created_at": "2026-12-12T15:40:33.021Z",
       "updated_at": "2026-12-12T15:40:33.021Z"
+    },
+    {
+      "id": "dfc41188-92ca-432d-aa6c-84271b4b149b",
+      "nombre": "CAROLINA ANTUNEZ",
+      "celular": "",
+      "ci": "2155864970014",
+      "direccion": "PUNTA CARRETAS",
+      "articulos": "CAMBIO DE CODIGO 799 POR NUMERO 6   360X 249 \nDIFERENCIA A FAVOR 193",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "",
+      "horario": "",
+      "notas": "",
+      "estado": "Saldo a Favor",
+      "created_at": "2026-12-14T21:02:56.969Z",
+      "updated_at": "2026-12-14T21:02:56.969Z"
     }
   ]
 }
