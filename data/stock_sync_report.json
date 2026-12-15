@@ -1,9 +1,142 @@
 {
-  "_ultima_sincronizacion": "2026-11-23T00:19:34.332632-03:00",
+  "_ultima_sincronizacion": "2026-12-15T14:27:06.895117-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [],
-  "sin_cambios": 198,
+  "actualizados": [
+    {
+      "sku": "245411",
+      "producto": "Alfombra PET Reciclado Bark",
+      "actual": 11,
+      "nuevo": 9
+    },
+    {
+      "sku": "245403",
+      "producto": "Alfombra PET Reciclado Bark",
+      "actual": 7,
+      "nuevo": 2
+    },
+    {
+      "sku": "245414",
+      "producto": "Alfombra PET Reciclado Bark",
+      "actual": 1,
+      "nuevo": 0
+    },
+    {
+      "sku": "24758-200X300",
+      "producto": "Alfombra Polipropileno Light Brown",
+      "actual": 8,
+      "nuevo": 6
+    },
+    {
+      "sku": "24758-250X250",
+      "producto": "Alfombra Polipropileno Light Brown",
+      "actual": 1,
+      "nuevo": 0
+    },
+    {
+      "sku": "24758-250X350",
+      "producto": "Alfombra Polipropileno Light Brown",
+      "actual": 6,
+      "nuevo": 4
+    },
+    {
+      "sku": "24758-300X400",
+      "producto": "Alfombra Polipropileno Light Brown",
+      "actual": 4,
+      "nuevo": 1
+    },
+    {
+      "sku": "789437",
+      "producto": "Alfombra Pura Lana Clay",
+      "actual": 2,
+      "nuevo": 0
+    },
+    {
+      "sku": "HO 52730-250X350",
+      "producto": "Alfombra Yute y Lana Beige",
+      "actual": 13,
+      "nuevo": 12
+    },
+    {
+      "sku": "HO 52730-200X400",
+      "producto": "Alfombra Yute y Lana Beige",
+      "actual": 5,
+      "nuevo": 4
+    },
+    {
+      "sku": "HO 51030-250X350",
+      "producto": "Alfombra Yute y Lana Charcoal",
+      "actual": 11,
+      "nuevo": 12
+    },
+    {
+      "sku": "0162G-250250",
+      "producto": "Alfombra Yute y Lana Grey",
+      "actual": 2,
+      "nuevo": 1
+    },
+    {
+      "sku": "HO10162G-250*350",
+      "producto": "Alfombra Yute y Lana Grey",
+      "actual": 6,
+      "nuevo": 5
+    },
+    {
+      "sku": "HO 53164-250X350",
+      "producto": "Alfombra Yute y Lana Ivory",
+      "actual": 10,
+      "nuevo": 9
+    },
+    {
+      "sku": "HO10162-200*300",
+      "producto": "Alfombra Yute y Lana Natural",
+      "actual": 14,
+      "nuevo": 13
+    },
+    {
+      "sku": "HO10162-250*350",
+      "producto": "Alfombra Yute y Lana Natural",
+      "actual": 8,
+      "nuevo": 9
+    },
+    {
+      "sku": "GR 2109012-210 NAT",
+      "producto": "Consola Ondina Natural",
+      "actual": 1,
+      "nuevo": 0
+    },
+    {
+      "sku": "GS67",
+      "producto": "Cuchillo para Quesos con Mango de Madera de Olivo",
+      "actual": 10,
+      "nuevo": 9
+    },
+    {
+      "sku": "GB182",
+      "producto": "Frutero Rústico de Madera de Olivo",
+      "actual": 25,
+      "nuevo": 24
+    },
+    {
+      "sku": "GB027",
+      "producto": "Tabla de Madera de Olivo Irregular",
+      "actual": 14,
+      "nuevo": 13
+    },
+    {
+      "sku": "GL262",
+      "producto": "Tabla de Madera de Olivo Rectangular",
+      "actual": 20,
+      "nuevo": 19
+    },
+    {
+      "sku": "GN502",
+      "producto": "Tabla de Madera de Olivo Rectangular End-grain",
+      "actual": 10,
+      "nuevo": 9
+    }
+  ],
+  "sin_cambios": 176,
   "excluidos_manualmente": [
     {
       "sku": "245413",
@@ -39,6 +172,102 @@
     {
       "sku": "1805-B",
       "producto": "Alfombra de Yute y Algodón Maíz"
+    },
+    {
+      "sku": "59766",
+      "producto": "Alfombra Persa Baloutch 1,37 × 0,85 m"
+    },
+    {
+      "sku": "59765",
+      "producto": "Alfombra Persa Baloutch 1,37 × 0,87 m"
+    },
+    {
+      "sku": "59769",
+      "producto": "Alfombra Persa Baloutch 1,37 × 0,94 m"
+    },
+    {
+      "sku": "59764",
+      "producto": "Alfombra Persa Baloutch 1,38 × 0,96 m"
+    },
+    {
+      "sku": "79299",
+      "producto": "Alfombra Persa Fine Vintage 1,48 × 0,95 m"
+    },
+    {
+      "sku": "59828",
+      "producto": "Alfombra Persa Garadjeh 1,25 × 0,97 m"
+    },
+    {
+      "sku": "57642",
+      "producto": "Alfombra Persa Kashgai 1,41 × 1,04 m"
+    },
+    {
+      "sku": "60024",
+      "producto": "Alfombra Persa Kilim Varni Sirdjan 1,24 × 1,03 m"
+    },
+    {
+      "sku": "58980",
+      "producto": "Alfombra Persa Kilim Varni Sirdjan 1,47 × 1,04 m"
+    },
+    {
+      "sku": "808",
+      "producto": "Alfombra Persa Lahore 1,55 × 0,85 m"
+    },
+    {
+      "sku": "58036",
+      "producto": "Alfombra Persa Vintage 0,89 × 0,75 m"
+    },
+    {
+      "sku": "58035",
+      "producto": "Alfombra Persa Vintage 1,33 × 0,91 m"
+    },
+    {
+      "sku": "2279",
+      "producto": "Alfombra Persa Vintage 1,34 × 0,82 m"
+    },
+    {
+      "sku": "58040",
+      "producto": "Alfombra Persa Vintage 1,49 × 1,05 m"
+    },
+    {
+      "sku": "791G",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,00 m"
+    },
+    {
+      "sku": "929G",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,00 m"
+    },
+    {
+      "sku": "911G",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,00 m"
+    },
+    {
+      "sku": "59882",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,00 m"
+    },
+    {
+      "sku": "1195",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,00 m"
+    },
+    {
+      "sku": "1194",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,00 m"
+    },
+    {
+      "sku": "1192",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,20 m"
+    },
+    {
+      "sku": "59888",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,30 m"
+    },
+    {
+      "sku": "1180",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,30 m"
+    },
+    {
+      "sku": "1153",
+      "producto": "Alfombra Persa Vintage Redonda Ø 1,30 m"
     },
     {
       "sku": "HO30102-150*150",
