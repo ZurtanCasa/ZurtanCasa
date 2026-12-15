@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-14T07:33:08.242155-03:00",
+  "_ultima_actualizacion": "2026-12-15T05:21:31.302905-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -11,28 +11,28 @@
       "clicks": 0
     },
     "yesterday": {
-      "spend": 0,
-      "revenue_reportado": 0,
+      "spend": 0.0,
+      "revenue_reportado": 0.0,
       "roas": 0,
       "conversiones": 0,
       "impressions": 0,
       "clicks": 0
     },
     "last_7d": {
-      "spend": 17.3,
+      "spend": 12.52,
       "revenue_reportado": 331.6,
-      "roas": 19.17,
+      "roas": 26.49,
       "conversiones": 1,
-      "impressions": 5587,
-      "clicks": 170
+      "impressions": 3596,
+      "clicks": 110
     },
     "last_30d": {
-      "spend": 134.77,
+      "spend": 127.67,
       "revenue_reportado": 1778.8,
-      "roas": 13.2,
+      "roas": 13.93,
       "conversiones": 3,
-      "impressions": 112724,
-      "clicks": 3817
+      "impressions": 101330,
+      "clicks": 3395
     }
   },
   "campanas": [
@@ -51,12 +51,12 @@
       "id": "120248395191950436",
       "nombre": "Promocion Noviembre Catalogo",
       "tipo": "performance",
-      "spend": 44.88,
+      "spend": 37.78,
       "revenue_reportado": 1320.0,
-      "roas": 29.41,
+      "roas": 34.94,
       "conversiones": 1,
-      "impressions": 76159,
-      "clicks": 2868
+      "impressions": 64765,
+      "clicks": 2446
     }
   ],
   "historico_mensual": [
@@ -202,30 +202,30 @@
         "clicks": 0,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
-        "new_followers_fb": 1,
+        "new_followers_fb": 0,
         "new_followers_ig": 0
       },
       "last_7d": {
-        "impressions": 5587,
-        "reach": 2362,
-        "spend": 17.3,
-        "cpm": 3.1,
-        "clicks": 170,
+        "impressions": 3596,
+        "reach": 1791,
+        "spend": 12.52,
+        "cpm": 3.48,
+        "clicks": 110,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 1208,
+        "profile_visits_ig": 939,
         "new_followers_fb": 2,
-        "new_followers_ig": 89
+        "new_followers_ig": 134
       },
       "last_30d": {
-        "impressions": 112724,
-        "reach": 30667,
-        "spend": 134.77,
-        "cpm": 1.2,
-        "clicks": 3817,
+        "impressions": 101330,
+        "reach": 29072,
+        "spend": 127.67,
+        "cpm": 1.26,
+        "clicks": 3395,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 6228,
+        "profile_visits_ig": 5744,
         "new_followers_fb": 15,
-        "new_followers_ig": 633
+        "new_followers_ig": 685
       }
     },
     "por_anuncio": [
@@ -234,10 +234,10 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "last_7d": {
-            "impressions": 5587,
-            "reach": 2362,
-            "spend": 17.3,
-            "cpm": 3.1
+            "impressions": 3596,
+            "reach": 1791,
+            "spend": 12.52,
+            "cpm": 3.48
           },
           "last_30d": {
             "impressions": 36565,
@@ -252,16 +252,16 @@
         "nombre": "Promo nov catalogo",
         "periodos": {
           "last_30d": {
-            "impressions": 76159,
-            "reach": 19659,
-            "spend": 44.88,
-            "cpm": 0.59
+            "impressions": 64765,
+            "reach": 18323,
+            "spend": 37.78,
+            "cpm": 0.58
           }
         }
       }
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45310
+    "ig_followers_total": 45330
   }
 }
