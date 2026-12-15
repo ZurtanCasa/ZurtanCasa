@@ -105,6 +105,22 @@ def login(page, user, password):
     page.click("input[name='BTNENTER']")
     time.sleep(10)
     frame = page.frames[0]
+
+    # Verificar que REALMENTE entró. Si seguimos en la pantalla de login
+    # (campo de contraseña visible / URL de inicio), las credenciales son
+    # inválidas — típicamente porque cambió la contraseña de Zeta y el secreto
+    # ZETA_PASS en GitHub quedó viejo. Antes esto imprimía "Login OK" en falso
+    # y dejaba toda la facturación del mes en curso en 0.
+    sigue_en_login = page.evaluate(
+        "() => !!document.querySelector(\"input[name='vSIMPLEPASSWORD']\")"
+    )
+    if sigue_en_login or "z.info.inicio" in (frame.url or ""):
+        raise RuntimeError(
+            "LOGIN FALLÓ: Zeta rechazó las credenciales (seguimos en la pantalla "
+            "de ingreso). Revisá/actualizá el secreto ZETA_PASS (y ZETA_USER) en "
+            "GitHub Actions — probablemente cambió la contraseña de Zeta."
+        )
+
     print(f"  Login OK — {frame.url}")
     return frame
 
