@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-16T07:04:29.718257-03:00",
+  "_ultima_actualizacion": "2026-12-16T17:07:36.057507-03:00",
   "_rango": "01/01/24 → 16/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -501,16 +501,16 @@
           "units": 10
         },
         "Muebles": {
-          "revenue_usd": 4050.0,
-          "units": 4
+          "revenue_usd": 3120.0,
+          "units": 3
         },
         "Olive Wood": {
           "revenue_usd": 951.18,
           "units": 10
         },
         "Alfombra persa": {
-          "revenue_usd": 14066.52,
-          "units": 9
+          "revenue_usd": 15220.12,
+          "units": 10
         },
         "Sin categoría": {
           "revenue_usd": 1140.7,
@@ -985,12 +985,12 @@
   },
   "por_categoria_total": {
     "Muebles": {
-      "revenue_usd": 74347.35,
-      "units": 140
+      "revenue_usd": 73417.35,
+      "units": 139
     },
     "Alfombra persa": {
-      "revenue_usd": 664257.64,
-      "units": 518
+      "revenue_usd": 665411.24,
+      "units": 519
     },
     "Exterior Pet": {
       "revenue_usd": 50955.7,
@@ -1024,8 +1024,8 @@
   "top_categorias": [
     {
       "categoria": "Alfombra persa",
-      "revenue_usd": 664257.64,
-      "units": 518
+      "revenue_usd": 665411.24,
+      "units": 519
     },
     {
       "categoria": "Sin categoría",
@@ -1044,8 +1044,8 @@
     },
     {
       "categoria": "Muebles",
-      "revenue_usd": 74347.35,
-      "units": 140
+      "revenue_usd": 73417.35,
+      "units": 139
     },
     {
       "categoria": "Yute y Lana",
@@ -1101,8 +1101,8 @@
     },
     {
       "articulo": "Varni Sirdjan",
-      "revenue_usd": 26527.54,
-      "units": 27,
+      "revenue_usd": 27681.14,
+      "units": 28,
       "categoria": "Alfombra persa"
     },
     {
@@ -2467,6 +2467,12 @@
         "categoria": "Alfombra persa"
       },
       {
+        "articulo": "Varni Sirdjan",
+        "revenue_usd": 10845.59,
+        "units": 7,
+        "categoria": "Alfombra persa"
+      },
+      {
         "articulo": "Fine Vintage",
         "revenue_usd": 9977.9,
         "units": 4,
@@ -2476,12 +2482,6 @@
         "articulo": "Kashgai",
         "revenue_usd": 9774.49,
         "units": 7,
-        "categoria": "Alfombra persa"
-      },
-      {
-        "articulo": "Varni Sirdjan",
-        "revenue_usd": 9691.99,
-        "units": 6,
         "categoria": "Alfombra persa"
       },
       {
@@ -2915,12 +2915,6 @@
         "revenue_usd": 941.8,
         "units": 2,
         "categoria": "Yute y Lana Nuevas"
-      },
-      {
-        "articulo": "Poltrona AMETISTA Gris",
-        "revenue_usd": 930.0,
-        "units": 1,
-        "categoria": "Muebles"
       },
       {
         "articulo": "Alfombra Polipropileno Light Brown 250x250 cm",
