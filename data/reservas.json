@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-16T14:13:58.096Z",
+  "_ultima_actualizacion": "2026-12-16T14:14:12.430Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -471,12 +471,12 @@
       "direccion": "DEAUVILLE 6861 ESQ NARIÑO.",
       "articulos": "2 YUTE Y LANA GREEN 3X2\ndecoradora MARIANA JAUME 099285321\nLA MESA LA ESTA RETIRANDO 3 DE NOV",
       "sena": "",
-      "sena_devuelta": false,
+      "sena_devuelta": true,
       "fecha_entrega": "2026-12-03",
       "notas": "seña devuelta.",
       "estado": "Pago y Sin Entregar",
       "created_at": "2026-10-01T21:58:43.696Z",
-      "updated_at": "2026-12-16T14:13:58.096Z",
+      "updated_at": "2026-12-16T14:14:12.430Z",
       "horario": ""
     },
     {
