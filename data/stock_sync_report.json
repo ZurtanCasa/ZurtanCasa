@@ -1,9 +1,16 @@
 {
-  "_ultima_sincronizacion": "2026-12-15T14:51:42.587193-03:00",
+  "_ultima_sincronizacion": "2026-12-16T01:57:15.536216-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [],
-  "sin_cambios": 198,
+  "actualizados": [
+    {
+      "sku": "90002",
+      "producto": "Poltrona Amatista Gris",
+      "actual": 2,
+      "nuevo": 1
+    }
+  ],
+  "sin_cambios": 197,
   "excluidos_manualmente": [
     {
       "sku": "245413",
