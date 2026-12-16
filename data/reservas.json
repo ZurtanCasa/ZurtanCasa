@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-16T14:14:12.430Z",
+  "_ultima_actualizacion": "2026-12-16T14:14:23.538Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -474,9 +474,9 @@
       "sena_devuelta": true,
       "fecha_entrega": "2026-12-03",
       "notas": "seña devuelta.",
-      "estado": "Pago y Sin Entregar",
+      "estado": "Pago y Entregado",
       "created_at": "2026-10-01T21:58:43.696Z",
-      "updated_at": "2026-12-16T14:14:12.430Z",
+      "updated_at": "2026-12-16T14:14:23.538Z",
       "horario": ""
     },
     {
