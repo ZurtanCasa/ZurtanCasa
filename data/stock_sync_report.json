@@ -1,9 +1,16 @@
 {
-  "_ultima_sincronizacion": "2026-12-17T14:03:09.617563-03:00",
+  "_ultima_sincronizacion": "2026-12-17T17:16:43.513235-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [],
-  "sin_cambios": 198,
+  "actualizados": [
+    {
+      "sku": "GB032",
+      "producto": "Tabla de Madera de Olivo con Mango",
+      "actual": 13,
+      "nuevo": 12
+    }
+  ],
+  "sin_cambios": 197,
   "excluidos_manualmente": [
     {
       "sku": "245413",

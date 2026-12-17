@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-17T14:01:38.349986-03:00",
+  "_ultima_actualizacion": "2026-12-17T17:15:09.642726-03:00",
   "_rango": "01/01/24 → 17/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -505,8 +505,8 @@
           "units": 3
         },
         "Olive Wood": {
-          "revenue_usd": 951.18,
-          "units": 10
+          "revenue_usd": 1094.38,
+          "units": 11
         },
         "Alfombra persa": {
           "revenue_usd": 15220.12,
@@ -997,8 +997,8 @@
       "units": 64
     },
     "Olive Wood": {
-      "revenue_usd": 1920.48,
-      "units": 18
+      "revenue_usd": 2063.68,
+      "units": 19
     },
     "Sin categoría": {
       "revenue_usd": 354579.9,
@@ -1064,8 +1064,8 @@
     },
     {
       "categoria": "Olive Wood",
-      "revenue_usd": 1920.48,
-      "units": 18
+      "revenue_usd": 2063.68,
+      "units": 19
     }
   ],
   "top_articulos": [
@@ -3109,6 +3109,12 @@
         "categoria": "Pura Lana"
       },
       {
+        "articulo": "Tabla de madera de olivo con mango 55cm",
+        "revenue_usd": 415.23,
+        "units": 3,
+        "categoria": "Olive Wood"
+      },
+      {
         "articulo": "Alfombra pet ivory 2x2",
         "revenue_usd": 392.0,
         "units": 1,
@@ -3197,12 +3203,6 @@
         "revenue_usd": 277.5,
         "units": 1,
         "categoria": "Yute y Lana Nuevas"
-      },
-      {
-        "articulo": "Tabla de madera de olivo con mango 55cm",
-        "revenue_usd": 272.03,
-        "units": 2,
-        "categoria": "Olive Wood"
       },
       {
         "articulo": "Yute Redonda 200 x 200",
