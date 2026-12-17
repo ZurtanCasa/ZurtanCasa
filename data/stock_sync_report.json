@@ -1,22 +1,9 @@
 {
-  "_ultima_sincronizacion": "2026-12-16T19:54:32.429570-03:00",
+  "_ultima_sincronizacion": "2026-12-16T23:57:59.589919-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [
-    {
-      "sku": "245411",
-      "producto": "Alfombra PET Reciclado Bark",
-      "actual": 9,
-      "nuevo": 11
-    },
-    {
-      "sku": "24758-200X300",
-      "producto": "Alfombra Polipropileno Light Brown",
-      "actual": 6,
-      "nuevo": 7
-    }
-  ],
-  "sin_cambios": 196,
+  "actualizados": [],
+  "sin_cambios": 198,
   "excluidos_manualmente": [
     {
       "sku": "245413",
