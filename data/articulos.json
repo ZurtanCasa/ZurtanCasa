@@ -1,7 +1,7 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-17T22:51:54.768243-03:00",
-  "_rango": "01/01/24 → 17/12/26",
+  "_ultima_actualizacion": "2026-12-18T13:33:39.648343-03:00",
+  "_rango": "01/01/24 → 18/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
     "2025": {
@@ -497,8 +497,8 @@
       },
       "12": {
         "Exterior Pet": {
-          "revenue_usd": 9702.48,
-          "units": 10
+          "revenue_usd": 11344.08,
+          "units": 11
         },
         "Muebles": {
           "revenue_usd": 3120.0,
@@ -993,8 +993,8 @@
       "units": 519
     },
     "Exterior Pet": {
-      "revenue_usd": 50955.7,
-      "units": 66
+      "revenue_usd": 52597.3,
+      "units": 67
     },
     "Olive Wood": {
       "revenue_usd": 2063.68,
@@ -1054,8 +1054,8 @@
     },
     {
       "categoria": "Exterior Pet",
-      "revenue_usd": 50955.7,
-      "units": 66
+      "revenue_usd": 52597.3,
+      "units": 67
     },
     {
       "categoria": "Yute y Lana Diseño",
@@ -1334,6 +1334,12 @@
       "categoria": "Alfombra persa"
     },
     {
+      "articulo": "Alfombra Polipropileno Light Brown 300x400 cm",
+      "revenue_usd": 6418.87,
+      "units": 4,
+      "categoria": "Exterior Pet"
+    },
+    {
       "articulo": "Yute y Lana 250 x 350 Grey",
       "revenue_usd": 6323.78,
       "units": 6,
@@ -1416,12 +1422,6 @@
       "revenue_usd": 4852.62,
       "units": 13,
       "categoria": "Alfombra persa"
-    },
-    {
-      "articulo": "Alfombra Polipropileno Light Brown 300x400 cm",
-      "revenue_usd": 4777.27,
-      "units": 3,
-      "categoria": "Exterior Pet"
     },
     {
       "articulo": "Pet Ivory 350x250",
@@ -2497,6 +2497,12 @@
         "categoria": "Alfombra persa"
       },
       {
+        "articulo": "Alfombra Polipropileno Light Brown 300x400 cm",
+        "revenue_usd": 6418.87,
+        "units": 4,
+        "categoria": "Exterior Pet"
+      },
+      {
         "articulo": "Kashgai-Shiraz",
         "revenue_usd": 6383.39,
         "units": 3,
@@ -2543,12 +2549,6 @@
         "revenue_usd": 4876.63,
         "units": 5,
         "categoria": "Alfombra persa"
-      },
-      {
-        "articulo": "Alfombra Polipropileno Light Brown 300x400 cm",
-        "revenue_usd": 4777.27,
-        "units": 3,
-        "categoria": "Exterior Pet"
       },
       {
         "articulo": "Yute y Lana Nuevas 200 x 300 Beige",

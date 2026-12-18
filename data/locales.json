@@ -1,14 +1,14 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-17T22:50:07.394134-03:00",
+  "_ultima_actualizacion": "2026-12-18T13:31:52.958196-03:00",
   "locales": [
     {
       "id": "juan_b_alberdi",
       "nombre": "Juan B Alberdi 6280",
       "mes_actual": {
-        "revenue": 43815.31,
-        "revenue_neto": 33392.47,
-        "orders_count": 27,
+        "revenue": 45456.91,
+        "revenue_neto": 35034.07,
+        "orders_count": 28,
         "devoluciones": 10422.84
       },
       "historico_mensual": [
@@ -479,12 +479,12 @@
         {
           "year": 2026,
           "month": 12,
-          "revenue_bruto": 43815.31,
-          "revenue_neto": 33392.47,
+          "revenue_bruto": 45456.91,
+          "revenue_neto": 35034.07,
           "devoluciones": 10422.84,
-          "orders_count": 27,
+          "orders_count": 28,
           "moneda_mix_original": {
-            "USD": 54235.61,
+            "USD": 55877.21,
             "UYU": 106.0
           },
           "tasa_uyu_usd": 41.670965,
