@@ -1,16 +1,9 @@
 {
-  "_ultima_sincronizacion": "2026-12-18T13:35:10.035308-03:00",
+  "_ultima_sincronizacion": "2026-12-18T17:19:37.957141-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [
-    {
-      "sku": "24758-300X400",
-      "producto": "Alfombra Polipropileno Light Brown",
-      "actual": 1,
-      "nuevo": 0
-    }
-  ],
-  "sin_cambios": 197,
+  "actualizados": [],
+  "sin_cambios": 198,
   "excluidos_manualmente": [
     {
       "sku": "245413",
