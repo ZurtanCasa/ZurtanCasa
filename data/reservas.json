@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-17T16:42:14.613Z",
+  "_ultima_actualizacion": "2026-12-18T14:49:39.206Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -65,7 +65,7 @@
       "notas": "",
       "estado": "Saldo a Favor",
       "created_at": "2026-09-28T16:34:56.781080-03:00",
-      "updated_at": "2026-09-28T16:34:56.781080-03:00"
+      "updated_at": "2026-12-18T14:49:39.206Z"
     },
     {
       "id": "10f30922-b10f-497b-80be-c88de7ccd1ff",
