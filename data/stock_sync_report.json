@@ -1,16 +1,22 @@
 {
-  "_ultima_sincronizacion": "2026-12-17T17:16:43.513235-03:00",
+  "_ultima_sincronizacion": "2026-12-17T22:53:27.965830-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
   "actualizados": [
     {
-      "sku": "GB032",
-      "producto": "Tabla de Madera de Olivo con Mango",
-      "actual": 13,
-      "nuevo": 12
+      "sku": "245411",
+      "producto": "Alfombra PET Reciclado Bark",
+      "actual": 11,
+      "nuevo": 10
+    },
+    {
+      "sku": "24758-200X300",
+      "producto": "Alfombra Polipropileno Light Brown",
+      "actual": 7,
+      "nuevo": 6
     }
   ],
-  "sin_cambios": 197,
+  "sin_cambios": 196,
   "excluidos_manualmente": [
     {
       "sku": "245413",

@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-17T17:15:09.642726-03:00",
+  "_ultima_actualizacion": "2026-12-17T22:51:54.768243-03:00",
   "_rango": "01/01/24 → 17/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -497,8 +497,8 @@
       },
       "12": {
         "Exterior Pet": {
-          "revenue_usd": 7916.48,
-          "units": 8
+          "revenue_usd": 9702.48,
+          "units": 10
         },
         "Muebles": {
           "revenue_usd": 3120.0,
@@ -993,8 +993,8 @@
       "units": 519
     },
     "Exterior Pet": {
-      "revenue_usd": 49169.7,
-      "units": 64
+      "revenue_usd": 50955.7,
+      "units": 66
     },
     "Olive Wood": {
       "revenue_usd": 2063.68,
@@ -1054,8 +1054,8 @@
     },
     {
       "categoria": "Exterior Pet",
-      "revenue_usd": 49169.7,
-      "units": 64
+      "revenue_usd": 50955.7,
+      "units": 66
     },
     {
       "categoria": "Yute y Lana Diseño",
@@ -2755,6 +2755,12 @@
         "categoria": "Muebles"
       },
       {
+        "articulo": "Alfombra Polipropileno Light Brown 200x300 cm",
+        "revenue_usd": 1797.28,
+        "units": 2,
+        "categoria": "Exterior Pet"
+      },
+      {
         "articulo": "Bakthiari",
         "revenue_usd": 1745.03,
         "units": 1,
@@ -2857,6 +2863,12 @@
         "categoria": "Alfombra persa"
       },
       {
+        "articulo": "HANDMADE PET DHURRIES - BARK 230x160",
+        "revenue_usd": 1202.0,
+        "units": 2,
+        "categoria": "Exterior Pet"
+      },
+      {
         "articulo": "Pura Lana 160 x 230 Vison",
         "revenue_usd": 1177.8,
         "units": 2,
@@ -2933,12 +2945,6 @@
         "revenue_usd": 891.0,
         "units": 1,
         "categoria": "Alfombra persa"
-      },
-      {
-        "articulo": "Alfombra Polipropileno Light Brown 200x300 cm",
-        "revenue_usd": 885.28,
-        "units": 1,
-        "categoria": "Exterior Pet"
       },
       {
         "articulo": "Yute y Lana Beige 250x250",
@@ -3137,12 +3143,6 @@
         "revenue_usd": 336.0,
         "units": 2,
         "categoria": "Muebles"
-      },
-      {
-        "articulo": "HANDMADE PET DHURRIES - BARK 230x160",
-        "revenue_usd": 328.0,
-        "units": 1,
-        "categoria": "Exterior Pet"
       },
       {
         "articulo": "HANDMADE PET DHURRIES - IVORY 230x160",
