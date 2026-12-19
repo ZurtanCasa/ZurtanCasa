@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-18T14:49:39.206Z",
+  "_ultima_actualizacion": "2026-12-19T14:44:37.476Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1983,6 +1983,22 @@
       "estado": "Préstamos",
       "created_at": "2026-12-15T21:24:46.329Z",
       "updated_at": "2026-12-15T21:24:46.329Z"
+    },
+    {
+      "id": "b69ba6f9-663d-4a60-b964-e4629dbd6e3a",
+      "nombre": "Pablo Pagani",
+      "celular": "",
+      "ci": "",
+      "direccion": "",
+      "articulos": "Retira para prueba No. 57642 y una  de pura lana 160 x 80.",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "2026-12-18",
+      "horario": "",
+      "notas": "",
+      "estado": "Entregado y Sin Pagar",
+      "created_at": "2026-12-19T14:44:37.476Z",
+      "updated_at": "2026-12-19T14:44:37.476Z"
     }
   ]
 }
