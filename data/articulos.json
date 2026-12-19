@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-18T17:18:05.853146-03:00",
+  "_ultima_actualizacion": "2026-12-18T22:47:38.329215-03:00",
   "_rango": "01/01/24 → 18/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -521,8 +521,8 @@
           "units": 2
         },
         "Yute y Lana": {
-          "revenue_usd": 1495.15,
-          "units": 3
+          "revenue_usd": 2262.75,
+          "units": 4
         },
         "Yute y Lana Nuevas": {
           "revenue_usd": 1254.14,
@@ -1009,8 +1009,8 @@
       "units": 133
     },
     "Yute y Lana": {
-      "revenue_usd": 67150.61,
-      "units": 78
+      "revenue_usd": 67918.21,
+      "units": 79
     },
     "Yute y Lana Nuevas": {
       "revenue_usd": 165020.55,
@@ -1049,8 +1049,8 @@
     },
     {
       "categoria": "Yute y Lana",
-      "revenue_usd": 67150.61,
-      "units": 78
+      "revenue_usd": 67918.21,
+      "units": 79
     },
     {
       "categoria": "Exterior Pet",
@@ -1448,6 +1448,12 @@
       "categoria": "Alfombra persa"
     },
     {
+      "articulo": "Yute y Lana 250 x 250 Grey",
+      "revenue_usd": 4113.25,
+      "units": 5,
+      "categoria": "Yute y Lana"
+    },
+    {
       "articulo": "Tabriz",
       "revenue_usd": 4032.0,
       "units": 1,
@@ -1512,12 +1518,6 @@
       "revenue_usd": 3351.9,
       "units": 2,
       "categoria": "Alfombra persa"
-    },
-    {
-      "articulo": "Yute y Lana 250 x 250 Grey",
-      "revenue_usd": 3345.65,
-      "units": 4,
-      "categoria": "Yute y Lana"
     },
     {
       "articulo": "Kilim Turkman",
@@ -2815,6 +2815,12 @@
         "categoria": "Muebles"
       },
       {
+        "articulo": "Yute y Lana 250 x 250 Grey",
+        "revenue_usd": 1439.25,
+        "units": 2,
+        "categoria": "Yute y Lana"
+      },
+      {
         "articulo": "Kilim Turkman",
         "revenue_usd": 1353.1,
         "units": 1,
@@ -3023,12 +3029,6 @@
         "revenue_usd": 672.0,
         "units": 1,
         "categoria": "Exterior Pet"
-      },
-      {
-        "articulo": "Yute y Lana 250 x 250 Grey",
-        "revenue_usd": 671.65,
-        "units": 1,
-        "categoria": "Yute y Lana"
       },
       {
         "articulo": "Pura Lana 70 x 200 Vison",
