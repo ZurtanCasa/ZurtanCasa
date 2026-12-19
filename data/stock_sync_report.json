@@ -1,16 +1,9 @@
 {
-  "_ultima_sincronizacion": "2026-12-18T22:49:08.494608-03:00",
+  "_ultima_sincronizacion": "2026-12-19T12:41:44.478954-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [
-    {
-      "sku": "0162G-250250",
-      "producto": "Alfombra Yute y Lana Grey",
-      "actual": 1,
-      "nuevo": 0
-    }
-  ],
-  "sin_cambios": 197,
+  "actualizados": [],
+  "sin_cambios": 198,
   "excluidos_manualmente": [
     {
       "sku": "245413",

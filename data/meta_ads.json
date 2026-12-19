@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-18T22:49:09.516312-03:00",
+  "_ultima_actualizacion": "2026-12-19T12:41:45.461442-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -27,12 +27,12 @@
       "clicks": 0
     },
     "last_30d": {
-      "spend": 106.89,
+      "spend": 100.16,
       "revenue_reportado": 1778.8,
-      "roas": 16.64,
+      "roas": 17.76,
       "conversiones": 3,
-      "impressions": 65263,
-      "clicks": 2086
+      "impressions": 53821,
+      "clicks": 1654
     }
   },
   "campanas": [
@@ -51,12 +51,12 @@
       "id": "120248395191950436",
       "nombre": "Promocion Noviembre Catalogo",
       "tipo": "performance",
-      "spend": 17.0,
+      "spend": 10.27,
       "revenue_reportado": 1320.0,
-      "roas": 77.65,
+      "roas": 128.53,
       "conversiones": 1,
-      "impressions": 28698,
-      "clicks": 1137
+      "impressions": 17256,
+      "clicks": 705
     }
   ],
   "historico_mensual": [
@@ -191,7 +191,7 @@
         "clicks": 0,
         "profile_visits_fb": 0,
         "profile_visits_ig": 0,
-        "new_followers_fb": 1,
+        "new_followers_fb": 0,
         "new_followers_ig": 0
       },
       "yesterday": {
@@ -212,20 +212,20 @@
         "cpm": 0,
         "clicks": 0,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 1353,
-        "new_followers_fb": 5,
-        "new_followers_ig": 230
+        "profile_visits_ig": 1700,
+        "new_followers_fb": 4,
+        "new_followers_ig": 220
       },
       "last_30d": {
-        "impressions": 65263,
-        "reach": 21923,
-        "spend": 106.89,
-        "cpm": 1.64,
-        "clicks": 2086,
+        "impressions": 53821,
+        "reach": 18738,
+        "spend": 100.16,
+        "cpm": 1.86,
+        "clicks": 1654,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 5934,
+        "profile_visits_ig": 6076,
         "new_followers_fb": 18,
-        "new_followers_ig": 758
+        "new_followers_ig": 738
       }
     },
     "por_anuncio": [
@@ -246,16 +246,16 @@
         "nombre": "Promo nov catalogo",
         "periodos": {
           "last_30d": {
-            "impressions": 28698,
-            "reach": 11094,
-            "spend": 17.0,
-            "cpm": 0.59
+            "impressions": 17256,
+            "reach": 8244,
+            "spend": 10.27,
+            "cpm": 0.6
           }
         }
       }
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45449
+    "ig_followers_total": 45462
   }
 }
