@@ -1,7 +1,7 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-20T22:40:16.726545-03:00",
-  "_rango": "01/01/24 → 20/12/26",
+  "_ultima_actualizacion": "2026-12-21T17:01:22.971047-03:00",
+  "_rango": "01/01/24 → 21/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
     "2025": {
@@ -505,12 +505,12 @@
           "units": 3
         },
         "Olive Wood": {
-          "revenue_usd": 1094.38,
-          "units": 11
+          "revenue_usd": 1159.98,
+          "units": 14
         },
         "Alfombra persa": {
-          "revenue_usd": 15220.12,
-          "units": 10
+          "revenue_usd": 15920.12,
+          "units": 11
         },
         "Sin categoría": {
           "revenue_usd": 1140.7,
@@ -989,16 +989,16 @@
       "units": 139
     },
     "Alfombra persa": {
-      "revenue_usd": 665411.24,
-      "units": 519
+      "revenue_usd": 666111.24,
+      "units": 520
     },
     "Exterior Pet": {
       "revenue_usd": 52597.3,
       "units": 67
     },
     "Olive Wood": {
-      "revenue_usd": 2063.68,
-      "units": 19
+      "revenue_usd": 2129.28,
+      "units": 22
     },
     "Sin categoría": {
       "revenue_usd": 354579.9,
@@ -1024,8 +1024,8 @@
   "top_categorias": [
     {
       "categoria": "Alfombra persa",
-      "revenue_usd": 665411.24,
-      "units": 519
+      "revenue_usd": 666111.24,
+      "units": 520
     },
     {
       "categoria": "Sin categoría",
@@ -1064,8 +1064,8 @@
     },
     {
       "categoria": "Olive Wood",
-      "revenue_usd": 2063.68,
-      "units": 19
+      "revenue_usd": 2129.28,
+      "units": 22
     }
   ],
   "top_articulos": [
@@ -3019,6 +3019,12 @@
         "categoria": "Muebles"
       },
       {
+        "articulo": "Kashgai Bag",
+        "revenue_usd": 700.0,
+        "units": 1,
+        "categoria": "Alfombra persa"
+      },
+      {
         "articulo": "Ghochan",
         "revenue_usd": 690.27,
         "units": 1,
@@ -3331,6 +3337,18 @@
         "categoria": "Olive Wood"
       },
       {
+        "articulo": "Cuchillo de queso mango madera de olivo, hoja acero inox",
+        "revenue_usd": 57.6,
+        "units": 3,
+        "categoria": "Olive Wood"
+      },
+      {
+        "articulo": "Cubierto de ensalada parisino de madera de olivo 25cm",
+        "revenue_usd": 53.04,
+        "units": 2,
+        "categoria": "Olive Wood"
+      },
+      {
         "articulo": "Yute y Algodon Maiz",
         "revenue_usd": 47.5,
         "units": 1,
@@ -3345,18 +3363,6 @@
       {
         "articulo": "Set de 4 Posavasos redondos de madera de olivo maciza",
         "revenue_usd": 33.6,
-        "units": 1,
-        "categoria": "Olive Wood"
-      },
-      {
-        "articulo": "Cubierto de ensalada parisino de madera de olivo 25cm",
-        "revenue_usd": 25.84,
-        "units": 1,
-        "categoria": "Olive Wood"
-      },
-      {
-        "articulo": "Cuchillo de queso mango madera de olivo, hoja acero inox",
-        "revenue_usd": 19.2,
         "units": 1,
         "categoria": "Olive Wood"
       },

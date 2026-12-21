@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-20T22:41:51.898746-03:00",
+  "_ultima_actualizacion": "2026-12-21T17:02:59.318357-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -27,12 +27,12 @@
       "clicks": 0
     },
     "last_30d": {
-      "spend": 93.58,
+      "spend": 89.89,
       "revenue_reportado": 458.8,
-      "roas": 4.9,
+      "roas": 5.1,
       "conversiones": 2,
-      "impressions": 42869,
-      "clicks": 1203
+      "impressions": 36565,
+      "clicks": 949
     }
   },
   "campanas": [
@@ -51,12 +51,12 @@
       "id": "120248395191950436",
       "nombre": "Promocion Noviembre Catalogo",
       "tipo": "performance",
-      "spend": 3.69,
+      "spend": 0.0,
       "revenue_reportado": 0.0,
-      "roas": 0.0,
+      "roas": 0,
       "conversiones": 0,
-      "impressions": 6304,
-      "clicks": 254
+      "impressions": 0,
+      "clicks": 0
     }
   ],
   "historico_mensual": [
@@ -212,20 +212,20 @@
         "cpm": 0,
         "clicks": 0,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 1902,
+        "profile_visits_ig": 2291,
         "new_followers_fb": 4,
-        "new_followers_ig": 193
+        "new_followers_ig": 186
       },
       "last_30d": {
-        "impressions": 42869,
-        "reach": 14591,
-        "spend": 93.58,
-        "cpm": 2.18,
-        "clicks": 1203,
+        "impressions": 36565,
+        "reach": 10656,
+        "spend": 89.89,
+        "cpm": 2.46,
+        "clicks": 949,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 6321,
+        "profile_visits_ig": 6804,
         "new_followers_fb": 16,
-        "new_followers_ig": 774
+        "new_followers_ig": 787
       }
     },
     "por_anuncio": [
@@ -240,22 +240,10 @@
             "cpm": 2.46
           }
         }
-      },
-      {
-        "id": "120248395191940436",
-        "nombre": "Promo nov catalogo",
-        "periodos": {
-          "last_30d": {
-            "impressions": 6304,
-            "reach": 4096,
-            "spend": 3.69,
-            "cpm": 0.59
-          }
-        }
       }
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45478
+    "ig_followers_total": 45491
   }
 }

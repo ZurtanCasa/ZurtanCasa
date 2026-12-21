@@ -1,9 +1,22 @@
 {
-  "_ultima_sincronizacion": "2026-12-20T22:41:50.838357-03:00",
+  "_ultima_sincronizacion": "2026-12-21T17:02:57.870586-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [],
-  "sin_cambios": 198,
+  "actualizados": [
+    {
+      "sku": "GB538",
+      "producto": "Cubierto de Ensalada Parisino de Madera de Olivo",
+      "actual": 4,
+      "nuevo": 3
+    },
+    {
+      "sku": "GS67",
+      "producto": "Cuchillo para Quesos con Mango de Madera de Olivo",
+      "actual": 9,
+      "nuevo": 7
+    }
+  ],
+  "sin_cambios": 196,
   "excluidos_manualmente": [
     {
       "sku": "245413",
