@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-21T14:28:48.296Z",
+  "_ultima_actualizacion": "2026-12-21T16:39:34.433Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -2031,6 +2031,22 @@
       "estado": "Préstamos",
       "created_at": "2026-12-21T14:28:48.296Z",
       "updated_at": "2026-12-21T14:28:48.296Z"
+    },
+    {
+      "id": "0258ea33-9dac-4c12-be25-41095e2a7fa4",
+      "nombre": "MON",
+      "celular": "",
+      "ci": "",
+      "direccion": "PNTA DEL ESTE",
+      "articulos": "ALFOMBRAS VARIAS PURA LANA DIFERENTES MEDIIDAS Y DOS 2X70 NATURAL.",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "",
+      "horario": "",
+      "notas": "",
+      "estado": "Entregado y Sin Pagar",
+      "created_at": "2026-12-21T16:39:34.433Z",
+      "updated_at": "2026-12-21T16:39:34.433Z"
     }
   ]
 }
