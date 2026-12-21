@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-21T17:01:22.971047-03:00",
+  "_ultima_actualizacion": "2026-12-21T19:50:44.622341-03:00",
   "_rango": "01/01/24 → 21/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -508,13 +508,13 @@
           "revenue_usd": 1159.98,
           "units": 14
         },
+        "Sin categoría": {
+          "revenue_usd": 1740.7,
+          "units": 2
+        },
         "Alfombra persa": {
           "revenue_usd": 15920.12,
           "units": 11
-        },
-        "Sin categoría": {
-          "revenue_usd": 1140.7,
-          "units": 1
         },
         "Pura Lana": {
           "revenue_usd": 365.5,
@@ -1001,8 +1001,8 @@
       "units": 22
     },
     "Sin categoría": {
-      "revenue_usd": 354579.9,
-      "units": 325
+      "revenue_usd": 355179.9,
+      "units": 326
     },
     "Pura Lana": {
       "revenue_usd": 91123.23,
@@ -1029,8 +1029,8 @@
     },
     {
       "categoria": "Sin categoría",
-      "revenue_usd": 354579.9,
-      "units": 325
+      "revenue_usd": 355179.9,
+      "units": 326
     },
     {
       "categoria": "Yute y Lana Nuevas",
@@ -1322,6 +1322,12 @@
       "categoria": "Alfombra persa"
     },
     {
+      "articulo": "Exento Iva",
+      "revenue_usd": 6630.51,
+      "units": 14,
+      "categoria": "Sin categoría"
+    },
+    {
       "articulo": "Silla OTTO Teak Cuero Negro 50 x 52 x 85",
       "revenue_usd": 6601.0,
       "units": 16,
@@ -1344,12 +1350,6 @@
       "revenue_usd": 6323.78,
       "units": 6,
       "categoria": "Yute y Lana"
-    },
-    {
-      "articulo": "Exento Iva",
-      "revenue_usd": 6030.51,
-      "units": 13,
-      "categoria": "Sin categoría"
     },
     {
       "articulo": "Varni- Sirdjan Design",
@@ -2653,6 +2653,12 @@
         "categoria": "Yute y Lana Nuevas"
       },
       {
+        "articulo": "Exento Iva",
+        "revenue_usd": 3200.0,
+        "units": 7,
+        "categoria": "Sin categoría"
+      },
+      {
         "articulo": "Yute y Lana 300 x 400 Natural",
         "revenue_usd": 2895.0,
         "units": 2,
@@ -2675,12 +2681,6 @@
         "revenue_usd": 2621.03,
         "units": 2,
         "categoria": "Exterior Pet"
-      },
-      {
-        "articulo": "Exento Iva",
-        "revenue_usd": 2600.0,
-        "units": 6,
-        "categoria": "Sin categoría"
       },
       {
         "articulo": "Naim 720",
