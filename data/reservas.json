@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-19T15:12:04.699Z",
+  "_ultima_actualizacion": "2026-12-21T14:28:48.296Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -2015,6 +2015,22 @@
       "estado": "Entregado y Sin Pagar",
       "created_at": "2026-12-19T15:12:04.699Z",
       "updated_at": "2026-12-19T15:12:04.699Z"
+    },
+    {
+      "id": "405e6ee7-6cb8-43e0-8ef9-b2db2958dbc6",
+      "nombre": "Roemmers",
+      "celular": "",
+      "ci": "",
+      "direccion": "",
+      "articulos": "Dos alfombras en prestamo 4x3.",
+      "sena": "",
+      "sena_devuelta": false,
+      "fecha_entrega": "",
+      "horario": "",
+      "notas": "",
+      "estado": "Préstamos",
+      "created_at": "2026-12-21T14:28:48.296Z",
+      "updated_at": "2026-12-21T14:28:48.296Z"
     }
   ]
 }
