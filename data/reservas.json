@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-22T16:23:17.205Z",
+  "_ultima_actualizacion": "2026-12-22T16:23:54.437Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -145,7 +145,8 @@
       "notas": "",
       "estado": "Entregado y Sin Pagar",
       "created_at": "2026-09-28T17:12:10.887827-03:00",
-      "updated_at": "2026-10-14T15:45:48.722Z"
+      "updated_at": "2026-12-22T16:23:54.437Z",
+      "horario": ""
     },
     {
       "id": "b0b4dd0d-ac8a-40da-a2b8-c9832245b95a",
