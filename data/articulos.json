@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-24T14:30:53.813042-03:00",
+  "_ultima_actualizacion": "2026-12-24T18:00:30.381237-03:00",
   "_rango": "01/01/24 → 24/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -351,8 +351,8 @@
       },
       "11": {
         "Alfombra persa": {
-          "revenue_usd": 84863.25,
-          "units": 53
+          "revenue_usd": 80184.52,
+          "units": 51
         },
         "Exterior Pet": {
           "revenue_usd": 11061.22,
@@ -363,8 +363,8 @@
           "units": 2
         },
         "Sin categoría": {
-          "revenue_usd": 39858.15,
-          "units": 20
+          "revenue_usd": 32566.15,
+          "units": 19
         },
         "Pura Lana": {
           "revenue_usd": 3517.38,
@@ -989,8 +989,8 @@
       "units": 139
     },
     "Alfombra persa": {
-      "revenue_usd": 666111.24,
-      "units": 520
+      "revenue_usd": 661432.51,
+      "units": 518
     },
     "Exterior Pet": {
       "revenue_usd": 52597.3,
@@ -1001,8 +1001,8 @@
       "units": 22
     },
     "Sin categoría": {
-      "revenue_usd": 355179.9,
-      "units": 326
+      "revenue_usd": 347887.9,
+      "units": 325
     },
     "Pura Lana": {
       "revenue_usd": 91123.23,
@@ -1024,13 +1024,13 @@
   "top_categorias": [
     {
       "categoria": "Alfombra persa",
-      "revenue_usd": 666111.24,
-      "units": 520
+      "revenue_usd": 661432.51,
+      "units": 518
     },
     {
       "categoria": "Sin categoría",
-      "revenue_usd": 355179.9,
-      "units": 326
+      "revenue_usd": 347887.9,
+      "units": 325
     },
     {
       "categoria": "Yute y Lana Nuevas",
@@ -1071,8 +1071,8 @@
   "top_articulos": [
     {
       "articulo": "Otros",
-      "revenue_usd": 344814.65,
-      "units": 293,
+      "revenue_usd": 337522.65,
+      "units": 292,
       "categoria": "Sin categoría"
     },
     {
@@ -1095,8 +1095,8 @@
     },
     {
       "articulo": "Ziegler",
-      "revenue_usd": 36989.18,
-      "units": 12,
+      "revenue_usd": 33632.05,
+      "units": 11,
       "categoria": "Alfombra persa"
     },
     {
@@ -1107,8 +1107,8 @@
     },
     {
       "articulo": "patchwork",
-      "revenue_usd": 25265.3,
-      "units": 13,
+      "revenue_usd": 23943.7,
+      "units": 12,
       "categoria": "Alfombra persa"
     },
     {
@@ -2438,8 +2438,8 @@
     "2026": [
       {
         "articulo": "Otros",
-        "revenue_usd": 119409.5,
-        "units": 75,
+        "revenue_usd": 112117.5,
+        "units": 74,
         "categoria": "Sin categoría"
       },
       {
@@ -2462,8 +2462,8 @@
       },
       {
         "articulo": "Ziegler",
-        "revenue_usd": 16304.18,
-        "units": 5,
+        "revenue_usd": 12947.05,
+        "units": 4,
         "categoria": "Alfombra persa"
       },
       {
@@ -2599,12 +2599,6 @@
         "categoria": "Alfombra persa"
       },
       {
-        "articulo": "patchwork",
-        "revenue_usd": 3975.3,
-        "units": 2,
-        "categoria": "Alfombra persa"
-      },
-      {
         "articulo": "Yute y Lana Nuevas 250 x 350 Ivory",
         "revenue_usd": 3888.14,
         "units": 3,
@@ -2668,6 +2662,12 @@
         "articulo": "Kilim Varni",
         "revenue_usd": 2885.69,
         "units": 4,
+        "categoria": "Alfombra persa"
+      },
+      {
+        "articulo": "patchwork",
+        "revenue_usd": 2653.7,
+        "units": 1,
         "categoria": "Alfombra persa"
       },
       {
