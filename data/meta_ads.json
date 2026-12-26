@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-25T23:44:16.798227-03:00",
+  "_ultima_actualizacion": "2026-12-26T13:45:26.932045-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -27,12 +27,12 @@
       "clicks": 0
     },
     "last_30d": {
-      "spend": 89.89,
+      "spend": 87.38,
       "revenue_reportado": 458.8,
-      "roas": 5.1,
+      "roas": 5.25,
       "conversiones": 2,
-      "impressions": 36565,
-      "clicks": 949
+      "impressions": 36092,
+      "clicks": 927
     }
   },
   "campanas": [
@@ -40,23 +40,12 @@
       "id": "120247886882040436",
       "nombre": "Coleccion Olivos",
       "tipo": "performance",
-      "spend": 89.89,
+      "spend": 87.38,
       "revenue_reportado": 458.8,
-      "roas": 5.1,
+      "roas": 5.25,
       "conversiones": 2,
-      "impressions": 36565,
-      "clicks": 949
-    },
-    {
-      "id": "120248395191950436",
-      "nombre": "Promocion Noviembre Catalogo",
-      "tipo": "performance",
-      "spend": 0.0,
-      "revenue_reportado": 0.0,
-      "roas": 0,
-      "conversiones": 0,
-      "impressions": 0,
-      "clicks": 0
+      "impressions": 36092,
+      "clicks": 927
     }
   ],
   "historico_mensual": [
@@ -212,20 +201,20 @@
         "cpm": 0,
         "clicks": 0,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 2239,
+        "profile_visits_ig": 1856,
         "new_followers_fb": 3,
-        "new_followers_ig": 126
+        "new_followers_ig": 114
       },
       "last_30d": {
-        "impressions": 36565,
-        "reach": 10656,
-        "spend": 89.89,
-        "cpm": 2.46,
-        "clicks": 949,
+        "impressions": 36092,
+        "reach": 10523,
+        "spend": 87.38,
+        "cpm": 2.42,
+        "clicks": 927,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 7611,
-        "new_followers_fb": 17,
-        "new_followers_ig": 766
+        "profile_visits_ig": 7428,
+        "new_followers_fb": 14,
+        "new_followers_ig": 730
       }
     },
     "por_anuncio": [
@@ -234,16 +223,16 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "last_30d": {
-            "impressions": 36565,
-            "reach": 10656,
-            "spend": 89.89,
-            "cpm": 2.46
+            "impressions": 36092,
+            "reach": 10523,
+            "spend": 87.38,
+            "cpm": 2.42
           }
         }
       }
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45533
+    "ig_followers_total": 45530
   }
 }
