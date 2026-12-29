@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-29T01:30:01.882453-03:00",
+  "_ultima_actualizacion": "2026-12-29T15:25:19.325274-03:00",
   "_rango": "01/01/24 → 29/12/26",
   "_nota": "Sin categoría = artículos facturados sin categoría en sistema",
   "por_anio_mes_categoria": {
@@ -497,7 +497,7 @@
       },
       "12": {
         "Exterior Pet": {
-          "revenue_usd": 11344.08,
+          "revenue_usd": 11744.08,
           "units": 11
         },
         "Muebles": {
@@ -993,7 +993,7 @@
       "units": 518
     },
     "Exterior Pet": {
-      "revenue_usd": 52597.3,
+      "revenue_usd": 52997.3,
       "units": 67
     },
     "Olive Wood": {
@@ -1054,7 +1054,7 @@
     },
     {
       "categoria": "Exterior Pet",
-      "revenue_usd": 52597.3,
+      "revenue_usd": 52997.3,
       "units": 67
     },
     {
@@ -1208,16 +1208,16 @@
       "categoria": "Yute y Lana Nuevas"
     },
     {
-      "articulo": "Pet Bark 300x200",
-      "revenue_usd": 11186.95,
-      "units": 18,
-      "categoria": "Exterior Pet"
-    },
-    {
       "articulo": "Yute y Lana Nuevas 250 x 350 Green",
       "revenue_usd": 11169.6,
       "units": 10,
       "categoria": "Yute y Lana Nuevas"
+    },
+    {
+      "articulo": "Pet Bark 300x200",
+      "revenue_usd": 10311.95,
+      "units": 17,
+      "categoria": "Exterior Pet"
     },
     {
       "articulo": "Yute y Lana 400 x 500 Natural",
@@ -1268,6 +1268,12 @@
       "categoria": "Pura Lana"
     },
     {
+      "articulo": "Pet Bark 350x250",
+      "revenue_usd": 8430.5,
+      "units": 10,
+      "categoria": "Exterior Pet"
+    },
+    {
       "articulo": "Yute y Lana 250 x 350 Natural",
       "revenue_usd": 8418.6,
       "units": 8,
@@ -1302,12 +1308,6 @@
       "revenue_usd": 7244.5,
       "units": 6,
       "categoria": "Pura Lana"
-    },
-    {
-      "articulo": "Pet Bark 350x250",
-      "revenue_usd": 7155.5,
-      "units": 9,
-      "categoria": "Exterior Pet"
     },
     {
       "articulo": "Silla OTTO Teak Cuero Marron 50 x 52 x 85",
@@ -2629,12 +2629,6 @@
         "categoria": "Alfombra persa"
       },
       {
-        "articulo": "Pet Bark 300x200",
-        "revenue_usd": 3480.95,
-        "units": 5,
-        "categoria": "Exterior Pet"
-      },
-      {
         "articulo": "Yute y Lana Nuevas 200 x 300 Green",
         "revenue_usd": 3368.88,
         "units": 4,
@@ -2683,6 +2677,12 @@
         "categoria": "Exterior Pet"
       },
       {
+        "articulo": "Pet Bark 300x200",
+        "revenue_usd": 2605.95,
+        "units": 4,
+        "categoria": "Exterior Pet"
+      },
+      {
         "articulo": "Naim 720",
         "revenue_usd": 2504.67,
         "units": 2,
@@ -2717,6 +2717,12 @@
         "revenue_usd": 2206.42,
         "units": 5,
         "categoria": "Yute y Lana"
+      },
+      {
+        "articulo": "Pet Bark 350x250",
+        "revenue_usd": 2167.5,
+        "units": 2,
+        "categoria": "Exterior Pet"
       },
       {
         "articulo": "Yute y Lana 300 x 400 Grey",
@@ -2933,12 +2939,6 @@
         "revenue_usd": 900.0,
         "units": 1,
         "categoria": "Muebles"
-      },
-      {
-        "articulo": "Pet Bark 350x250",
-        "revenue_usd": 892.5,
-        "units": 1,
-        "categoria": "Exterior Pet"
       },
       {
         "articulo": "Pet Ivory 350x250",
