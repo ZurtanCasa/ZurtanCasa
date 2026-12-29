@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-29T16:49:29.446Z",
+  "_ultima_actualizacion": "2026-12-29T23:45:00.965Z",
   "reservas": [
     {
       "id": "01be2f95-dc5e-48b9-b7ca-f2a70b0540b1",
@@ -1838,9 +1838,9 @@
       "fecha_entrega": "",
       "horario": "",
       "notas": "Llevar a pde",
-      "estado": "Pago y Sin Entregar",
+      "estado": "Pago y Entregado",
       "created_at": "2026-12-10T19:19:38.733Z",
-      "updated_at": "2026-12-16T19:27:28.883Z"
+      "updated_at": "2026-12-29T23:45:00.965Z"
     },
     {
       "id": "41857a46-953f-4e1c-8348-8dcbee80845a",
