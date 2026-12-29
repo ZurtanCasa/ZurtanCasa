@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-29T15:26:52.298460-03:00",
+  "_ultima_actualizacion": "2026-12-29T19:03:00.229825-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -233,6 +233,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45510
+    "ig_followers_total": 45509
   }
 }
