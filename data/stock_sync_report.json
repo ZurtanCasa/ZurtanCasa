@@ -1,52 +1,9 @@
 {
-  "_ultima_sincronizacion": "2026-12-29T19:02:58.855717-03:00",
+  "_ultima_sincronizacion": "2026-12-30T00:09:27.541021-03:00",
   "dry_run": false,
   "location": "Zurtan Casa",
-  "actualizados": [
-    {
-      "sku": "245416",
-      "producto": "Alfombra PET Reciclado Anthracite",
-      "actual": 9,
-      "nuevo": 7
-    },
-    {
-      "sku": "245403",
-      "producto": "Alfombra PET Reciclado Bark",
-      "actual": 3,
-      "nuevo": 2
-    },
-    {
-      "sku": "245401",
-      "producto": "Alfombra PET Reciclado Ivory",
-      "actual": 11,
-      "nuevo": 10
-    },
-    {
-      "sku": "789430",
-      "producto": "Alfombra Pura Lana Graphite",
-      "actual": 3,
-      "nuevo": 2
-    },
-    {
-      "sku": "HO11326-80*120",
-      "producto": "Alfombra Pura Lana Natural Grey",
-      "actual": 4,
-      "nuevo": 3
-    },
-    {
-      "sku": "HO11326-70*300",
-      "producto": "Alfombra Pura Lana Natural Grey",
-      "actual": 5,
-      "nuevo": 4
-    },
-    {
-      "sku": "HO10162G-80*120",
-      "producto": "Alfombra Yute y Lana Grey",
-      "actual": 8,
-      "nuevo": 7
-    }
-  ],
-  "sin_cambios": 191,
+  "actualizados": [],
+  "sin_cambios": 198,
   "excluidos_manualmente": [
     {
       "sku": "245413",

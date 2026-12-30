@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-29T18:59:33.009373-03:00",
+  "_ultima_actualizacion": "2026-12-30T00:06:12.341528-03:00",
   "locales": [
     {
       "id": "juan_b_alberdi",
@@ -487,7 +487,7 @@
             "USD": 60160.41,
             "UYU": 106.0
           },
-          "tasa_uyu_usd": 41.461416,
+          "tasa_uyu_usd": 41.364158,
           "_emitida_filtered": true
         }
       ]

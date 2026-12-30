@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2026-12-29T19:03:00.229825-03:00",
+  "_ultima_actualizacion": "2026-12-30T00:09:28.516595-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -27,12 +27,12 @@
       "clicks": 0
     },
     "last_30d": {
-      "spend": 67.43,
+      "spend": 61.18,
       "revenue_reportado": 331.6,
-      "roas": 4.92,
+      "roas": 5.42,
       "conversiones": 1,
-      "impressions": 27713,
-      "clicks": 759
+      "impressions": 22840,
+      "clicks": 670
     }
   },
   "campanas": [
@@ -40,12 +40,12 @@
       "id": "120247886882040436",
       "nombre": "Coleccion Olivos",
       "tipo": "performance",
-      "spend": 67.43,
+      "spend": 61.18,
       "revenue_reportado": 331.6,
-      "roas": 4.92,
+      "roas": 5.42,
       "conversiones": 1,
-      "impressions": 27713,
-      "clicks": 759
+      "impressions": 22840,
+      "clicks": 670
     }
   ],
   "historico_mensual": [
@@ -201,20 +201,20 @@
         "cpm": 0,
         "clicks": 0,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 626,
+        "profile_visits_ig": 312,
         "new_followers_fb": 0,
-        "new_followers_ig": 39
+        "new_followers_ig": 20
       },
       "last_30d": {
-        "impressions": 27713,
-        "reach": 9150,
-        "spend": 67.43,
-        "cpm": 2.43,
-        "clicks": 759,
+        "impressions": 22840,
+        "reach": 8004,
+        "spend": 61.18,
+        "cpm": 2.68,
+        "clicks": 670,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 7073,
+        "profile_visits_ig": 7029,
         "new_followers_fb": 12,
-        "new_followers_ig": 661
+        "new_followers_ig": 653
       }
     },
     "por_anuncio": [
@@ -223,10 +223,10 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "last_30d": {
-            "impressions": 27713,
-            "reach": 9150,
-            "spend": 67.43,
-            "cpm": 2.43
+            "impressions": 22840,
+            "reach": 8004,
+            "spend": 61.18,
+            "cpm": 2.68
           }
         }
       }
