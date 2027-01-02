@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2027-01-02T00:02:02.465891-03:00",
+  "_ultima_actualizacion": "2027-01-02T14:15:35.739894-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -91,9 +91,9 @@
         "cpm": 0,
         "clicks": 0,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 125,
+        "profile_visits_ig": 126,
         "new_followers_fb": 0,
-        "new_followers_ig": 22
+        "new_followers_ig": 26
       },
       "last_30d": {
         "impressions": 12223,
@@ -102,9 +102,9 @@
         "cpm": 3.36,
         "clicks": 404,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 6572,
+        "profile_visits_ig": 6573,
         "new_followers_fb": 10,
-        "new_followers_ig": 621
+        "new_followers_ig": 625
       }
     },
     "por_anuncio": [
@@ -123,6 +123,6 @@
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45498
+    "ig_followers_total": 45496
   }
 }
