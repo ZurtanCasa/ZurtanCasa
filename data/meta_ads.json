@@ -1,6 +1,6 @@
 {
   "_status": "ok",
-  "_ultima_actualizacion": "2027-01-01T18:58:33.892688-03:00",
+  "_ultima_actualizacion": "2027-01-02T00:02:02.465891-03:00",
   "periodos": {
     "today": {
       "spend": 0,
@@ -27,12 +27,12 @@
       "clicks": 0
     },
     "last_30d": {
-      "spend": 46.39,
+      "spend": 41.09,
       "revenue_reportado": 331.6,
-      "roas": 7.15,
+      "roas": 8.07,
       "conversiones": 1,
-      "impressions": 15332,
-      "clicks": 486
+      "impressions": 12223,
+      "clicks": 404
     }
   },
   "campanas": [
@@ -40,12 +40,12 @@
       "id": "120247886882040436",
       "nombre": "Coleccion Olivos",
       "tipo": "performance",
-      "spend": 46.39,
+      "spend": 41.09,
       "revenue_reportado": 331.6,
-      "roas": 7.15,
+      "roas": 8.07,
       "conversiones": 1,
-      "impressions": 15332,
-      "clicks": 486
+      "impressions": 12223,
+      "clicks": 404
     }
   ],
   "historico_mensual": [
@@ -91,20 +91,20 @@
         "cpm": 0,
         "clicks": 0,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 140,
+        "profile_visits_ig": 125,
         "new_followers_fb": 0,
-        "new_followers_ig": 24
+        "new_followers_ig": 22
       },
       "last_30d": {
-        "impressions": 15332,
-        "reach": 5538,
-        "spend": 46.39,
-        "cpm": 3.03,
-        "clicks": 486,
+        "impressions": 12223,
+        "reach": 4255,
+        "spend": 41.09,
+        "cpm": 3.36,
+        "clicks": 404,
         "profile_visits_fb": 0,
-        "profile_visits_ig": 6711,
+        "profile_visits_ig": 6572,
         "new_followers_fb": 10,
-        "new_followers_ig": 638
+        "new_followers_ig": 621
       }
     },
     "por_anuncio": [
@@ -113,16 +113,16 @@
         "nombre": "Coleccion olivos",
         "periodos": {
           "last_30d": {
-            "impressions": 15332,
-            "reach": 5538,
-            "spend": 46.39,
-            "cpm": 3.03
+            "impressions": 12223,
+            "reach": 4255,
+            "spend": 41.09,
+            "cpm": 3.36
           }
         }
       }
     ],
     "_ig_ok": true,
     "_fb_ok": true,
-    "ig_followers_total": 45500
+    "ig_followers_total": 45498
   }
 }
